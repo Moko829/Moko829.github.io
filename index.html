@@ -3,562 +3,375 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Molly | EHS & Compliance Professional</title>
-  <meta name="description" content="Molly Owens is an EHS and compliance professional in Clayton, NC. OSHA-30, DOT hazmat, SCCA safety volunteer, and UMGC B.S. candidate (Spring 2027), with selected coursework case studies." />
-  <meta name="theme-color" content="#085041" />
+  <title>Molly Owens | EHS &amp; Compliance Professional</title>
+  <meta name="description" content="Molly Owens is an EHS and compliance professional in Clayton, NC with 5+ years in manufacturing, two OSHA-30 cards, and a UMGC B.S. in Environmental Health and Safety (Spring 2027). See her project work." />
+  <meta name="theme-color" content="#0B3D2C" />
 
-  <!-- Link preview (LinkedIn, text messages, email). Upload og-image.png to the same repo as index.html. -->
+  <!-- Link preview (LinkedIn, text messages, email) -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Molly | EHS & Compliance Professional" />
-  <meta property="og:description" content="OSHA-30, DOT hazmat, SCCA safety volunteer, and UMGC B.S. candidate in Environmental Health & Safety. See selected case studies from my coursework." />
+  <meta property="og:title" content="Molly Owens | EHS &amp; Compliance Professional" />
+  <meta property="og:description" content="5+ years in manufacturing, OSHA-30 General Industry and Construction, SCCA safety volunteer, and UMGC B.S. candidate in Environmental Health and Safety." />
   <meta property="og:url" content="https://moko829.github.io/" />
   <meta property="og:image" content="https://moko829.github.io/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23085041'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23E1F5EE'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2300704A'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (!theme) {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --green-dark:   #085041;
-      --green-mid:    #0F6E56;
-      --green-light:  #1D9E75;
-      --green-tint:   #E1F5EE;
-      --amber:        #C8922A;
-      --text-primary: #1A1A18;
-      --text-secondary: #4A4A46;
-      --text-muted:   #6B6B63;
-      --bg:           #F7F5F0;
-      --surface:      #FFFFFF;
-      --border:       #E0DDD5;
-      --border-light: #ECEAE4;
+      --paper:      #F6F7F5;
+      --surface:    #FFFFFF;
+      --ink:        #17201C;
+      --muted:      #56625C;
+      --line:       #DCE2DE;
+      --green:      #00704A;
+      --green-deep: #0B3D2C;
+      --green-tint: #E3F1EA;
+      --yellow:     #F2B705;
+      --yellow-ink: #5A4300;
+      --focus:      #0B6BCB;
+      --display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+      --body: 'Public Sans', system-ui, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --paper:      #0F1613;
+      --surface:    #17211C;
+      --ink:        #E7EDE9;
+      --muted:      #A3B0A9;
+      --line:       #2A3731;
+      --green:      #3FC28C;
+      --green-deep: #CFEBDD;
+      --green-tint: #183528;
+      --yellow:     #F2C23A;
+      --yellow-ink: #F2C23A;
+      --focus:      #7DB8FF;
     }
 
     html { scroll-behavior: smooth; }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
     body {
-      font-family: 'Inter', system-ui, sans-serif;
+      font-family: var(--body);
       font-size: 16px;
-      line-height: 1.7;
-      color: var(--text-primary);
-      background: var(--bg);
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--paper);
+      -webkit-font-smoothing: antialiased;
     }
 
-    a:focus-visible {
-      outline: 2px solid var(--green-mid);
-      outline-offset: 3px;
-      border-radius: 4px;
-    }
+    a { color: var(--green); }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
 
     .skip-link {
-      position: absolute;
-      left: -9999px;
-      top: 0;
-      background: var(--green-dark);
-      color: #fff;
-      padding: 8px 14px;
-      z-index: 200;
-      font-size: 14px;
+      position: absolute; left: -9999px; top: 0;
+      background: var(--green-deep); color: var(--paper);
+      padding: 8px 14px; z-index: 100;
     }
-    .skip-link:focus { left: 8px; top: 8px; }
+    .skip-link:focus { left: 12px; top: 12px; }
 
-    /* ── NAV ── */
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(247, 245, 240, 0.92);
+    .container { max-width: 880px; margin: 0 auto; padding: 0 2rem; }
+    .prose { max-width: 64ch; }
+
+    /* ---------- Nav ---------- */
+    .site-nav {
+      position: sticky; top: 0; z-index: 50;
+      background: color-mix(in srgb, var(--paper) 92%, transparent);
       backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-light);
-      padding: 0 2rem;
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
     }
-
-    nav ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.25rem 1.4rem;
-      list-style: none;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 0.85rem 0;
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 0 2rem;
+      display: flex; align-items: center; gap: 1.5rem; height: 56px;
     }
-
-    nav a {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      text-decoration: none;
-      transition: color 0.15s;
+    .nav-name {
+      font-family: var(--display); font-weight: 700; font-size: 20px;
+      color: var(--ink); text-decoration: none; white-space: nowrap;
     }
-
-    nav a:hover { color: var(--green-mid); }
-
-    /* ── LAYOUT ── */
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 0 2rem;
+    .nav-links {
+      list-style: none; display: flex; gap: 1.25rem; margin-left: auto;
+      overflow-x: auto; scrollbar-width: none;
     }
-
-    section {
-      padding: 3.5rem 0;
-      border-bottom: 1px solid var(--border-light);
-      scroll-margin-top: 3.25rem;
-    }
-
-    section:last-of-type { border-bottom: none; }
-
-    /* ── HERO ── */
-    #hero {
-      padding: 4rem 0 3.5rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-eyebrow {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: var(--green-mid);
-      margin-bottom: 0.6rem;
-    }
-
-    h1 {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: clamp(56px, 10vw, 80px);
-      font-weight: 700;
-      line-height: 0.95;
-      letter-spacing: -1px;
-      color: var(--text-primary);
-      margin-bottom: 0.5rem;
-    }
-
-    .hero-subtitle {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 22px;
-      font-weight: 400;
-      color: var(--text-secondary);
-      letter-spacing: 0.3px;
-      margin-bottom: 1.4rem;
-    }
-
-    .hero-bio {
-      font-size: 15px;
-      color: var(--text-secondary);
-      max-width: 540px;
-      line-height: 1.7;
-      margin-bottom: 1.25rem;
-    }
-
-    .looking {
-      background: var(--green-tint);
-      border: 1px solid #9FE1CB;
-      border-radius: 10px;
-      padding: 12px 18px 14px;
-      max-width: 540px;
-      margin-bottom: 1.4rem;
-    }
-
-    .looking-label {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--green-dark);
-      margin-bottom: 2px;
-    }
-
-    .looking p:last-child {
-      font-size: 14px;
-      line-height: 1.6;
-      color: var(--green-dark);
-    }
-
-    .hero-link {
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      font-size: 14px; font-weight: 500; color: var(--muted);
+      text-decoration: none; white-space: nowrap;
+      padding: 16px 0 14px; border-bottom: 2px solid transparent;
       display: inline-block;
-      margin-top: 1.4rem;
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--green-mid);
-      text-decoration: none;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-links a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--green); }
+
+    .theme-toggle {
+      flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%;
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+      display: grid; place-items: center; cursor: pointer;
+    }
+    .theme-toggle svg { width: 18px; height: 18px; }
+    .theme-toggle .icon-sun { display: none; }
+    [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+    [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+    /* ---------- Sections ---------- */
+    section { padding: 4.5rem 0; scroll-margin-top: 56px; border-bottom: 1px solid var(--line); }
+    h2 {
+      font-family: var(--display); font-weight: 700; font-size: 38px;
+      line-height: 1.05; color: var(--ink); margin-bottom: 1.5rem;
+    }
+    .section-lead { color: var(--muted); margin-bottom: 1.75rem; }
+
+    .js .reveal { opacity: 0; transform: translateY(10px); transition: opacity .6s ease, transform .6s ease; }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal { opacity: 1; transform: none; transition: none; }
     }
 
-    .hero-link:hover { text-decoration: underline; }
-
-    .tag-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+    /* ---------- Hero ---------- */
+    #hero { padding: 4rem 0 3.5rem; }
+    .hero-top { display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: center; }
+    .headshot {
+      width: 156px; height: 156px; border-radius: 50%; object-fit: cover;
+      border: 4px solid var(--surface); box-shadow: 0 0 0 2px var(--green);
     }
-
-    .tag {
-      font-size: 12px;
-      font-weight: 500;
-      padding: 4px 12px;
-      border-radius: 99px;
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      background: var(--surface);
-      font-family: 'Inter', sans-serif;
+    h1 {
+      font-family: var(--display); font-weight: 700;
+      font-size: clamp(58px, 9vw, 88px); line-height: .92; letter-spacing: -1px;
     }
+    .hero-role { font-family: var(--display); font-size: 24px; font-weight: 500; color: var(--muted); margin-top: .35rem; }
 
-    .tag.featured {
-      background: var(--green-tint);
-      color: var(--green-dark);
-      border-color: #9FE1CB;
+    .hero-bio { margin-top: 2rem; color: var(--muted); font-size: 17px; }
+    .looking {
+      margin-top: 1.25rem; padding: 14px 18px; border-radius: 10px;
+      background: var(--green-tint); border-left: 4px solid var(--green);
     }
+    .looking h2 { font-family: var(--body); font-size: 14px; font-weight: 600; margin: 0 0 2px; color: var(--green-deep); }
+    .looking p { font-size: 15px; color: var(--ink); }
 
-    /* ── SECTION LABELS ── */
-    .section-label {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 1.75rem;
-      padding-bottom: 0.6rem;
-      border-bottom: 1px solid var(--border-light);
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.5rem; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--body); font-size: 15px; font-weight: 600;
+      padding: 10px 18px; border-radius: 8px; text-decoration: none;
+      border: 1.5px solid var(--green); cursor: pointer;
     }
+    .btn svg { width: 16px; height: 16px; }
+    .btn-primary { background: var(--green); color: #fff; }
+    [data-theme="dark"] .btn-primary { color: #0F1613; }
+    .btn-primary:hover { background: var(--green-deep); border-color: var(--green-deep); }
+    [data-theme="dark"] .btn-primary:hover { color: #0F1613; }
+    .btn-secondary { background: transparent; color: var(--green); }
+    .btn-secondary:hover { background: var(--green-tint); }
 
-    /* ── TIMELINE ── */
-    .timeline {
-      position: relative;
-      padding-left: 24px;
+    .stats {
+      list-style: none; margin-top: 2.75rem;
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
     }
+    .stats li { padding: 1rem 1rem 1.1rem 0; }
+    .stats li + li { padding-left: 1.25rem; border-left: 1px solid var(--line); }
+    .stat-num { font-family: var(--display); font-weight: 700; font-size: 52px; line-height: 1; color: var(--green); font-variant-numeric: tabular-nums; }
+    .stat-label { font-size: 14px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
 
-    .timeline::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 8px;
-      bottom: 0;
-      width: 2px;
-      background: linear-gradient(to bottom, var(--green-mid), transparent);
-    }
-
-    .tl-entry {
-      position: relative;
-      margin-bottom: 2rem;
-      padding-bottom: 2rem;
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .tl-entry:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-
+    /* ---------- Education / Experience timeline ---------- */
+    .timeline { border-left: 2px solid var(--line); padding-left: 1.5rem; }
+    .tl-entry { position: relative; padding-bottom: 2.25rem; }
+    .tl-entry:last-child { padding-bottom: 0; }
     .tl-entry::before {
-      content: '';
-      position: absolute;
-      left: -28px;
-      top: 7px;
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--green-mid);
-      border: 2px solid var(--bg);
-      outline: 1px solid var(--green-mid);
+      content: ''; position: absolute; left: calc(-1.5rem - 7px); top: 6px;
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--paper); border: 2px solid var(--green);
     }
+    .tl-date { font-size: 14px; color: var(--muted); }
+    .tl-title { font-family: var(--display); font-size: 26px; font-weight: 600; line-height: 1.15; margin-top: 2px; }
+    .tl-org { font-weight: 500; color: var(--green); margin-bottom: .5rem; }
+    .tl-entry p.tl-body { color: var(--muted); margin-bottom: .5rem; }
+    .tl-entry ul { padding-left: 1.1rem; color: var(--muted); }
+    .tl-entry li { margin-bottom: .3rem; }
 
-    .tl-date {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: var(--green-mid);
-      margin-bottom: 3px;
+    /* ---------- Selected work ---------- */
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1.25rem; }
+    .filter-btn {
+      font-family: var(--body); font-size: 14px; font-weight: 500;
+      padding: 7px 14px; border-radius: 99px; cursor: pointer;
+      border: 1px solid var(--line); background: var(--surface); color: var(--muted);
     }
-
-    .tl-title {
-      font-size: 16px;
-      font-weight: 500;
-      color: var(--text-primary);
-      margin-bottom: 2px;
-    }
-
-    .tl-org {
-      font-size: 14px;
-      color: var(--text-muted);
-      margin-bottom: 10px;
-    }
-
-    .tl-body {
-      font-size: 14px;
-      color: var(--text-secondary);
-      line-height: 1.7;
-    }
-
-    .tl-bullets {
-      font-size: 14px;
-      color: var(--text-secondary);
-      line-height: 1.75;
-      padding-left: 1.1rem;
-      margin-top: 6px;
-    }
-
-    .tl-bullets li { margin-bottom: 3px; }
-
-    /* ── SELECTED WORK ── */
-    .work-intro {
-      font-size: 14px;
-      color: var(--text-secondary);
-      max-width: 600px;
-      margin-bottom: 1.5rem;
-    }
+    .filter-btn:hover { color: var(--ink); border-color: var(--green); }
+    .filter-btn[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+    [data-theme="dark"] .filter-btn[aria-pressed="true"] { color: #0F1613; }
 
     .case {
-      background: var(--surface);
-      border: 1px solid var(--border-light);
-      border-radius: 12px;
-      padding: 20px 22px 22px;
-      margin-bottom: 14px;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+      padding: 22px 24px; margin-bottom: 12px;
     }
-
-    .case-kicker {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--green-mid);
-      margin-bottom: 4px;
-    }
-
-    .case h3 {
-      font-size: 18px;
-      font-weight: 500;
-      line-height: 1.35;
-      color: var(--text-primary);
-      margin-bottom: 1rem;
-    }
-
-    .case-row { margin-bottom: 0.9rem; }
-
-    .case-label {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 1.2px;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 1px;
-    }
-
-    .case-row p:last-child {
-      font-size: 14px;
-      color: var(--text-secondary);
-      line-height: 1.7;
-    }
-
-    .case .tag-row { margin-top: 1.1rem; }
-
-    .case-filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 1.25rem;
-    }
-
-    .filter-btn {
-      font-family: 'Inter', sans-serif;
-      font-size: 13px;
-      font-weight: 500;
-      padding: 6px 14px;
-      border-radius: 99px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-secondary);
-      cursor: pointer;
-      transition: border-color 0.15s, background 0.15s, color 0.15s;
-    }
-
-    .filter-btn:hover { border-color: var(--green-mid); color: var(--green-dark); }
-
-    .filter-btn[aria-pressed="true"] {
-      background: var(--green-tint);
-      border-color: #9FE1CB;
-      color: var(--green-dark);
-    }
-
     .case[hidden] { display: none; }
-
-    /* ── CERT CARDS ── */
-    .cert-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 10px;
+    .case-head { display: flex; gap: 20px; align-items: flex-start; }
+    .case-intro { flex: 1; min-width: 0; }
+    .case-course { font-size: 13px; font-weight: 600; color: var(--green); }
+    .case h3 { font-family: var(--display); font-size: 25px; font-weight: 600; line-height: 1.15; margin: 2px 0 6px; }
+    .case-summary { color: var(--muted); }
+    .case-thumb {
+      width: 132px; height: 88px; object-fit: cover; object-position: top left;
+      border-radius: 8px; border: 1px solid var(--line); flex-shrink: 0; background: #fff;
+    }
+    .case-toggle {
+      margin-top: 14px; font-family: var(--body); font-size: 14px; font-weight: 600;
+      color: var(--green); background: none; border: none; cursor: pointer; padding: 4px 0;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .case-toggle::after {
+      content: ''; width: 8px; height: 8px; margin-top: -3px;
+      border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+      transform: rotate(45deg); transition: transform .2s ease;
+    }
+    .case-toggle[aria-expanded="true"]::after { transform: rotate(-135deg); margin-top: 3px; }
+    .case-body { overflow: hidden; }
+    .case-body-inner { padding-top: 10px; }
+    .case-body h4 { font-size: 14px; font-weight: 600; color: var(--ink); margin: 1rem 0 .2rem; }
+    .case-body p { color: var(--muted); max-width: 68ch; }
+    .case-figure { margin: 6px 0 4px; }
+    .case-figure img {
+      width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); background: #fff; display: block;
+    }
+    .case-figure figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; font-style: italic; }
+    .case-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1.1rem; }
+    .case-tags li {
+      font-size: 13px; padding: 3px 10px; border-radius: 99px;
+      background: var(--green-tint); color: var(--green-deep);
     }
 
-    .cert-card {
-      background: var(--surface);
-      border: 1px solid var(--border-light);
-      border-radius: 10px;
-      padding: 14px 16px;
+    /* ---------- Roadmap (the race track) ---------- */
+    .track {
+      list-style: none; position: relative;
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
+      padding-top: 34px; margin-bottom: 2.5rem;
+    }
+    .track::before {
+      content: ''; position: absolute; left: 8px; right: 8px; top: 12px; height: 4px;
+      background: repeating-linear-gradient(90deg, var(--line) 0 14px, transparent 14px 22px);
+    }
+    .track::after {
+      content: ''; position: absolute; left: 8px; top: 12px; height: 4px;
+      width: var(--progress, 30%); background: var(--green); border-radius: 2px;
+    }
+    .stop { position: relative; }
+    .stop-marker {
+      position: absolute; top: -32px; left: 0; z-index: 1;
+      width: 24px; height: 24px; border-radius: 50%;
+      background: var(--paper); border: 3px solid var(--line);
+    }
+    .stop-done .stop-marker { background: var(--green); border-color: var(--green); }
+    .stop-done .stop-marker::after {
+      content: ''; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px;
+      border-right: 2.5px solid #fff; border-bottom: 2.5px solid #fff; transform: rotate(45deg);
+    }
+    [data-theme="dark"] .stop-done .stop-marker::after { border-color: #0F1613; }
+    .stop-now .stop-marker { border-color: var(--yellow); background: var(--paper); box-shadow: inset 0 0 0 4px var(--paper), inset 0 0 0 12px var(--yellow); }
+    .stop-next .stop-marker { border-color: var(--green); }
+    .stop-goal .stop-marker {
+      border-radius: 4px; border: 2px solid var(--ink);
+      background: repeating-conic-gradient(var(--ink) 0 25%, var(--surface) 0 50%) 0 0 / 10px 10px;
+    }
+    .stop-status { font-size: 12px; font-weight: 600; color: var(--muted); }
+    .stop-done .stop-status { color: var(--green); }
+    .stop-now .stop-status { color: var(--yellow-ink); }
+    .stop-name { font-family: var(--display); font-size: 20px; font-weight: 600; line-height: 1.1; margin: 2px 0 4px; }
+    .stop-detail { font-size: 13px; color: var(--muted); line-height: 1.4; }
+
+    .also h3 { font-size: 15px; font-weight: 600; margin-bottom: .6rem; }
+    .also ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px; }
+    .also li {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+      padding: 12px 14px; font-weight: 500; font-size: 15px;
+    }
+    .also li span { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+
+    /* ---------- Volunteer (motorsports) ---------- */
+    .race-card {
+      position: relative; background: var(--surface); border: 1px solid var(--line);
+      border-radius: 12px; padding: 26px 24px 22px; margin-bottom: 12px; overflow: hidden;
+    }
+    .race-card::before {
+      content: ''; position: absolute; left: 0; right: 0; top: 0; height: 8px;
+      background: repeating-conic-gradient(var(--ink) 0 25%, var(--surface) 0 50%) 0 0 / 8px 8px;
+      opacity: .85;
+    }
+    .race-card h3 { font-family: var(--display); font-size: 24px; font-weight: 600; margin-bottom: 4px; }
+    .race-card p { color: var(--muted); }
+
+    /* ---------- Skills ---------- */
+    .skill-groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem 2rem; }
+    .skill-group h3 { font-family: var(--display); font-size: 22px; font-weight: 600; margin-bottom: .6rem; }
+    .skill-group ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+    .skill-group li {
+      font-size: 14px; padding: 5px 12px; border-radius: 99px;
+      border: 1px solid var(--line); background: var(--surface);
     }
 
-    .cert-card.pending {
-      border-style: dashed;
-    }
+    /* ---------- Contact ---------- */
+    #contact { border-bottom: none; }
+    .contact-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.25rem; }
 
-    .cert-card .cert-name {
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--text-primary);
-      margin-bottom: 3px;
-    }
+    footer { text-align: center; padding: 2rem; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 
-    .cert-card .cert-detail {
-      font-size: 12px;
-      color: var(--text-muted);
+    .to-top {
+      position: fixed; right: 20px; bottom: 20px; z-index: 40;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--green); color: #fff; border: none; cursor: pointer;
+      display: grid; place-items: center;
+      opacity: 0; pointer-events: none; transform: translateY(8px);
+      transition: opacity .2s ease, transform .2s ease;
     }
+    [data-theme="dark"] .to-top { color: #0F1613; }
+    .to-top.show { opacity: 1; pointer-events: auto; transform: none; }
+    .to-top svg { width: 20px; height: 20px; }
 
-    .cert-card .cert-badge {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      background: var(--green-tint);
-      color: var(--green-dark);
-      padding: 2px 8px;
-      border-radius: 99px;
-      margin-bottom: 6px;
-    }
-
-    .cert-card .pending-badge {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      background: #FAF0DC;
-      color: #633806;
-      padding: 2px 8px;
-      border-radius: 99px;
-      margin-bottom: 6px;
-    }
-
-    /* ── SCCA BLOCKS ── */
-    .scca-block {
-      background: var(--surface);
-      border-left: 3px solid var(--green-mid);
-      border-radius: 0 10px 10px 0;
-      padding: 16px 18px;
-      margin-bottom: 10px;
-      border-top: 1px solid var(--border-light);
-      border-right: 1px solid var(--border-light);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .scca-block .scca-role {
-      font-size: 15px;
-      font-weight: 500;
-      color: var(--text-primary);
-      margin-bottom: 5px;
-    }
-
-    .scca-block .scca-body {
-      font-size: 14px;
-      color: var(--text-secondary);
-      line-height: 1.65;
-    }
-
-    /* ── SKILLS ── */
-    .skill-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 0;
-    }
-
-    .skill-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 14px;
-      color: var(--text-secondary);
-      padding: 10px 0;
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .skill-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--green-light);
-      flex-shrink: 0;
-    }
-
-    /* ── CONTACT ── */
-    .contact-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 1rem;
-    }
-
-    .contact-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 14px;
-      color: var(--text-secondary);
-      text-decoration: none;
-      border: 1px solid var(--border);
-      padding: 8px 16px;
-      border-radius: 8px;
-      background: var(--surface);
-      transition: border-color 0.15s, color 0.15s;
-    }
-
-    .contact-link:hover {
-      border-color: var(--green-mid);
-      color: var(--green-dark);
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      text-align: center;
-      padding: 2rem;
-      font-size: 12px;
-      color: var(--text-muted);
-      font-style: italic;
-      border-top: 1px solid var(--border-light);
-    }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 600px) {
-      .container { padding: 0 1.25rem; }
-      nav { padding: 0 1.25rem; }
-      nav ul {
-        flex-wrap: nowrap;
-        gap: 1.1rem;
-        overflow-x: auto;
-        white-space: nowrap;
-        scrollbar-width: none;
-        padding: 0.7rem 1.5rem 0.7rem 0;
-        -webkit-mask-image: linear-gradient(to right, #000 88%, transparent);
-        mask-image: linear-gradient(to right, #000 88%, transparent);
+    /* ---------- Small screens ---------- */
+    @media (max-width: 760px) {
+      .track { grid-template-columns: 1fr; gap: 18px; padding-top: 0; padding-left: 40px; }
+      .track::before {
+        left: 10px; right: auto; top: 6px; bottom: 6px; width: 4px; height: auto;
+        background: repeating-linear-gradient(180deg, var(--line) 0 14px, transparent 14px 22px);
       }
-      nav ul::-webkit-scrollbar { display: none; }
-      section { scroll-margin-top: 3rem; }
-      .cert-grid { grid-template-columns: 1fr 1fr; }
-      .case { padding: 18px 16px 20px; }
+      .track::after { left: 10px; top: 6px; width: 4px; height: var(--progress-v, 30%); }
+      .stop-marker { top: 0; left: -40px; }
+      .skill-groups { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .container, .nav-inner { padding: 0 1.25rem; }
+      .nav-name { display: none; }
+      .nav-links {
+        margin-left: 0;
+        -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+        mask-image: linear-gradient(to right, #000 85%, transparent);
+        padding-right: 1.5rem;
+      }
+      section { padding: 3.25rem 0; }
+      .hero-top { grid-template-columns: 1fr; gap: 1.25rem; }
+      .headshot { width: 112px; height: 112px; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .stats li:nth-child(3) { padding-left: 0; border-left: none; border-top: 1px solid var(--line); }
+      .stats li:nth-child(4) { border-top: 1px solid var(--line); }
+      .stat-num { font-size: 44px; }
+      .case { padding: 18px 16px; }
+      .case-thumb { width: 84px; height: 64px; }
     }
   </style>
 </head>
@@ -566,63 +379,71 @@
 
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav aria-label="Main">
-    <ul>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#work">Selected Work</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#certifications">Certifications</a></li>
-      <li><a href="#volunteer">Volunteer</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+  <nav class="site-nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="nav-name" href="#hero">Molly Owens</a>
+      <ul class="nav-links">
+        <li><a href="#education">Education</a></li>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#volunteer">Volunteer</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      </button>
+    </div>
   </nav>
 
   <main id="main">
 
-    <!-- HERO -->
     <section id="hero">
       <div class="container">
-        <p class="hero-eyebrow">EHS &amp; Compliance Portfolio</p>
-        <h1>Molly</h1>
-        <p class="hero-subtitle">Environmental Health &amp; Safety &nbsp;&middot;&nbsp; Clayton, NC</p>
-        <p class="hero-bio">
-          EHS and compliance professional with hands-on experience in DOT coordination, industrial safety, and emergency response. Currently completing a B.S. in Environmental Health &amp; Safety at UMGC (expected Spring 2027), with active field experience through SCCA volunteer work in safety inspection and grid operations.
-        </p>
-        <div class="looking">
-          <p class="looking-label">What I'm looking for</p>
-          <p>EHS, safety, and compliance roles in manufacturing, pharmaceutical, and industrial settings. I'm based in Clayton, NC, open to the Raleigh-Durham area and beyond, and finishing my degree in Spring 2027.</p>
+        <div class="hero-top">
+          <img class="headshot" src="img/molly-headshot.jpg" width="400" height="400" alt="Molly Owens smiling, wearing clear-framed glasses" />
+          <div>
+            <h1>Molly Owens</h1>
+            <p class="hero-role">Environmental health and safety, Clayton, NC</p>
+          </div>
         </div>
-        <div class="tag-row">
-          <span class="tag featured">OSHA-30 Certified</span>
-          <span class="tag featured">DOT Compliance</span>
-          <span class="tag featured">Hazmat Response</span>
-          <span class="tag featured">Industrial Hygiene</span>
-          <span class="tag featured">ISO 14001</span>
-          <span class="tag featured">AutoCAD</span>
-          <span class="tag featured">Dean's List, Spring &amp; Summer 2026</span>
-          <span class="tag">UMGC B.S. Candidate</span>
-          <span class="tag">SCCA Volunteer</span>
-          <span class="tag">Safety Inspections</span>
-          <span class="tag">Technical Writing</span>
+        <div class="prose">
+          <p class="hero-bio">EHS and compliance professional with hands-on experience in DOT coordination, industrial safety, and emergency response. I'm finishing a B.S. in Environmental Health and Safety at UMGC (Spring 2027, Dean's List), and I put safety into practice at the racetrack as an SCCA volunteer.</p>
+          <div class="looking">
+            <h2>What I'm looking for</h2>
+            <p>EHS, safety, and compliance roles in manufacturing, pharmaceutical, and industrial settings, in the Raleigh-Durham area and beyond.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="Molly-Owens-Resume.pdf" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              Download my resume (PDF)
+            </a>
+            <a class="btn btn-secondary" href="mailto:ncsumbo@gmail.com">Email me</a>
+          </div>
         </div>
-        <a class="hero-link" href="#work">See my selected work &rarr;</a>
+        <ul class="stats" aria-label="At a glance">
+          <li><p class="stat-num"><span data-count="5">5</span>+</p><p class="stat-label">years in steel and automotive manufacturing</p></li>
+          <li><p class="stat-num"><span data-count="3">3</span></p><p class="stat-label">facilities supported on safety at Nucor</p></li>
+          <li><p class="stat-num"><span data-count="10">10</span></p><p class="stat-label">EHS projects you can read below</p></li>
+          <li><p class="stat-num"><span data-count="2">2</span></p><p class="stat-label">OSHA-30 cards, General Industry and Construction</p></li>
+        </ul>
       </div>
     </section>
 
-    <!-- EDUCATION -->
-    <section id="education">
+    <section id="education" class="reveal">
       <div class="container">
-        <h2 class="section-label">Education</h2>
+        <h2>Education</h2>
         <div class="timeline">
           <div class="tl-entry">
             <p class="tl-date">2023 to Spring 2027 (expected)</p>
-            <p class="tl-title">B.S. in Environmental Health &amp; Safety</p>
+            <p class="tl-title">B.S. in Environmental Health and Safety</p>
             <p class="tl-org">University of Maryland Global Campus (UMGC)</p>
-            <p class="tl-body">Dean's List, Spring 2026 and Summer 2026. Coursework integrates environmental systems, chemistry, regulatory compliance, and technical communication. Selected coursework includes:</p>
-            <ul class="tl-bullets">
-              <li>ENHS 300, Environmental Systems: life cycle analysis, pollutant assessment across lithosphere, hydrosphere, atmosphere, and biosphere</li>
-              <li>Environmental Chemistry: chemical behavior, TCE, pH, international environmental protocols</li>
+            <p class="tl-body">Dean's List, Spring 2026 and Summer 2026. Coursework includes:</p>
+            <ul>
+              <li>ENHS 300, Environmental Systems: life cycle analysis and pollutant assessment across land, water, air, and living systems</li>
+              <li>Environmental Chemistry: chemical behavior, TCE, pH, and international environmental protocols</li>
               <li>ENHS 310, Hazardous Substances and Toxicology: workplace toxicology, exposure science, and contaminants such as PCBs, Chromium VI, and MTBE</li>
               <li>ENHS 315, Risk Assessment in Environmental Health and Safety: the EPA risk assessment process, risk ranking, and cost-benefit analysis</li>
               <li>ENHS 320, Incident Response and Investigation: root cause analysis, incident command, and emergency planning</li>
@@ -631,7 +452,7 @@
               <li>ENHS 340, Environmental Technology and Control: sampling and analysis, release reporting, and remediation</li>
               <li>ENHS 400, Ergonomics and Human Factors: injury data analysis, task analysis, and ergonomic controls and training</li>
               <li>ENHS 405, Pollution Prevention Strategies: ISO 14001 auditing, life cycle assessment, and stormwater pollution prevention plans</li>
-              <li>WRTG 393, Advanced Technical Writing: professional reports, presentations, and job application materials targeting EHS roles</li>
+              <li>WRTG 393, Advanced Technical Writing: professional reports, presentations, and job application materials</li>
             </ul>
           </div>
           <div class="tl-entry">
@@ -643,404 +464,387 @@
       </div>
     </section>
 
-    <!-- SELECTED WORK -->
-    <section id="work">
+    <section id="work" class="reveal">
       <div class="container">
-        <h2 class="section-label">Selected Work</h2>
-        <p class="work-intro">
-          These projects come from my UMGC coursework. They use hypothetical scenarios or public records, such as EPA site files and federal investigation reports, so no real client or employer information is involved. The methods and regulations in them are real.
-        </p>
-        <div class="case-filters" role="group" aria-label="Filter projects by topic">
+        <h2>Selected work</h2>
+        <p class="section-lead prose">These projects come from my UMGC coursework. They use hypothetical scenarios or public records, such as EPA site files and federal investigation reports, so no real client or employer information is involved. The methods and regulations in them are real. Open any project to read the full write-up.</p>
+        <div class="filters" role="group" aria-label="Show projects by topic">
           <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
           <button type="button" class="filter-btn" data-filter="environmental" aria-pressed="false">Environmental</button>
-          <button type="button" class="filter-btn" data-filter="hygiene" aria-pressed="false">Hygiene &amp; Ergonomics</button>
-          <button type="button" class="filter-btn" data-filter="fire" aria-pressed="false">Fire &amp; Emergency</button>
+          <button type="button" class="filter-btn" data-filter="hygiene" aria-pressed="false">Hygiene and ergonomics</button>
+          <button type="button" class="filter-btn" data-filter="fire" aria-pressed="false">Fire and emergency</button>
           <button type="button" class="filter-btn" data-filter="risk" aria-pressed="false">Risk</button>
         </div>
-
+        <div class="cases">
         <article class="case" data-topic="hygiene">
-          <p class="case-kicker">ENHS 335 &middot; Occupational Health and Industrial Hygiene</p>
-          <h3>Toluene Exposure on a Turbine Plant Paint Line</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>A hypothetical wind and solar turbine generator plant in Charleston, SC, where painters spray toluene-based primer and topcoat on steel tower sections, including inside the towers.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">ENHS 335 &middot; Occupational Health and Industrial Hygiene</p>
+              <h3>Toluene Exposure on a Turbine Plant Paint Line</h3>
+              <p class="case-summary">Air sampling plan and respirator training for painters working with toluene.</p>
+            </div>
+            <img class="case-thumb" src="img/toluene-controls-slide.jpg" width="1467" height="825" alt="" loading="lazy" />
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Built a compliance air sampling plan for the coating and finishing workers (painters, paint mixers, and booth filter changers). Toluene has very different limits from OSHA, NIOSH, ACGIH, and Cal/OSHA, so I compared them and went with the most protective: full-shift results against the 20 ppm ACGIH limit and short-term results against the 150 ppm NIOSH STEL. I picked the sampling methods and flagged painting inside tower sections as the likely worst-case task. Then I built a 3 to 4 minute pre-shift training on toluene's early warning signs (headache, dizziness, confusion) that ends with every worker doing a seal check on their own respirator.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>Having PPE doesn't mean people use it correctly. That came up in a NIOSH study of a similar plant, so my training has workers practice, not just listen. I also drew on my own experience: at Aisin, sprayed parts went inside a sealed box, and at Nucor, pre-shift talks were the most effective way to reach a crew.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Industrial hygiene</span>
-            <span class="tag">Air sampling</span>
-            <span class="tag">Exposure limits</span>
-            <span class="tag">Safety training</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-0">Read the full project</button>
+          <div class="case-body" id="case-body-0" hidden>
+            <div class="case-body-inner">
+            <figure class="case-figure">
+              <img src="img/toluene-controls-slide.jpg" width="1467" height="825" alt="Training slide with a top view of a cross-draft paint booth and the limits of each control" loading="lazy" />
+              <figcaption>A slide from my pre-shift training. I drew the booth diagram in PowerPoint.</figcaption>
+            </figure>
+              <h4>The scenario</h4>
+              <p>A hypothetical wind and solar turbine generator plant in Charleston, SC, where painters spray toluene-based primer and topcoat on steel tower sections, including inside the towers.</p>
+              <h4>What I did</h4>
+              <p>Built a compliance air sampling plan for the coating and finishing workers (painters, paint mixers, and booth filter changers). Toluene has very different limits from OSHA, NIOSH, ACGIH, and Cal/OSHA, so I compared them and went with the most protective: full-shift results against the 20 ppm ACGIH limit and short-term results against the 150 ppm NIOSH STEL. I picked the sampling methods and flagged painting inside tower sections as the likely worst-case task. Then I built a 3 to 4 minute pre-shift training on toluene's early warning signs (headache, dizziness, confusion) that ends with every worker doing a seal check on their own respirator.</p>
+              <h4>What I took from it</h4>
+              <p>Having PPE doesn't mean people use it correctly. That came up in a NIOSH study of a similar plant, so my training has workers practice, not just listen. I also drew on my own experience: at Aisin, sprayed parts went inside a sealed box, and at Nucor, pre-shift talks were the most effective way to reach a crew.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Industrial hygiene</li><li>Air sampling</li><li>Exposure limits</li><li>Safety training</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="fire">
-          <p class="case-kicker">ENHS 325 &middot; Fire Prevention and Protection</p>
-          <h3>Fire and Life Safety Program for a Warehouse Adding a Gasoline Tank</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>A hypothetical 48,000 square foot building supply warehouse in Clayton, NC, with 55 employees, adding a 500-gallon aboveground gasoline tank. Earlier in the course, I audited a fleet company's fuel island and warehouse.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">ENHS 325 &middot; Fire Prevention and Protection</p>
+              <h3>Fire and Life Safety Program for a Warehouse Adding a Gasoline Tank</h3>
+              <p class="case-summary">A fire and life safety program for a new 500-gallon gasoline tank, plus a fuel island audit.</p>
+            </div>
+            
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Wrote the fire and life safety program under NFPA 30 and OSHA 29 CFR 1910.106: tank safeguards, bonding and grounding, hot work permits, inspections, training, and an Emergency Action Plan with assigned roles and evacuation wardens. In the audit, I documented 17 compliant items and 6 potential problems, each with a fix. The top problem was a fuel delivery where the hose was hooked up before the bonding cable. Others included pallets blocking an exit path and a gas detector that took about 60 seconds to alarm.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>Small steps done out of order cause big problems. Bond first, then connect the hose. I recommended a two-person sign-off so that step can't get skipped.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Fire prevention</span>
-            <span class="tag">NFPA 30</span>
-            <span class="tag">Flammable liquids</span>
-            <span class="tag">Emergency action planning</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-1">Read the full project</button>
+          <div class="case-body" id="case-body-1" hidden>
+            <div class="case-body-inner">
+              <h4>The scenario</h4>
+              <p>A hypothetical 48,000 square foot building supply warehouse in Clayton, NC, with 55 employees, adding a 500-gallon aboveground gasoline tank. Earlier in the course, I audited a fleet company's fuel island and warehouse.</p>
+              <h4>What I did</h4>
+              <p>Wrote the fire and life safety program under NFPA 30 and OSHA 29 CFR 1910.106: tank safeguards, bonding and grounding, hot work permits, inspections, training, and an Emergency Action Plan with assigned roles and evacuation wardens. In the audit, I documented 17 compliant items and 6 potential problems, each with a fix. The top problem was a fuel delivery where the hose was hooked up before the bonding cable. Others included pallets blocking an exit path and a gas detector that took about 60 seconds to alarm.</p>
+              <h4>What I took from it</h4>
+              <p>Small steps done out of order cause big problems. Bond first, then connect the hose. I recommended a two-person sign-off so that step can't get skipped.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Fire prevention</li><li>NFPA 30</li><li>Flammable liquids</li><li>Emergency action planning</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="environmental">
-          <p class="case-kicker">ENHS 405 &middot; Pollution Prevention Strategies</p>
-          <h3>Environmental Management at a Waste Transfer Facility</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>A hypothetical city waste transfer and recovery facility run by a private operator, used as the same site all term.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">ENHS 405 &middot; Pollution Prevention Strategies</p>
+              <h3>Environmental Management at a Waste Transfer Facility</h3>
+              <p class="case-summary">An ISO 14001 audit, a road salt life cycle assessment, and a stormwater plan for one facility.</p>
+            </div>
+            
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Audited the facility's environmental management system against ISO 14001:2026 and found major gaps: missing procedures, no action plans, and no proof that compliance checks, audits, or management reviews happened. I also caught a policy that still named another company and a federal regulation listed as applying when it doesn't. Then I did a life cycle assessment of the rock salt used for deicing, and wrote an industrial stormwater pollution prevention plan (SWPPP) with a marked-up site map, pollutant sources, a team with assigned duties, and controls.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>Once chloride gets into water, there's no practical way to take it back out. So the biggest wins come from the stages the facility controls directly: covering the salt pile, training the crew on smart salting, and sweeping up and reusing leftover salt. I also learned to make controls measurable, like a salt-use log the EMS can track.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">ISO 14001 auditing</span>
-            <span class="tag">Life cycle assessment</span>
-            <span class="tag">Stormwater (SWPPP)</span>
-            <span class="tag">Pollution prevention</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-2">Read the full project</button>
+          <div class="case-body" id="case-body-2" hidden>
+            <div class="case-body-inner">
+              <h4>The scenario</h4>
+              <p>A hypothetical city waste transfer and recovery facility run by a private operator, used as the same site all term.</p>
+              <h4>What I did</h4>
+              <p>Audited the facility's environmental management system against ISO 14001:2026 and found major gaps: missing procedures, no action plans, and no proof that compliance checks, audits, or management reviews happened. I also caught a policy that still named another company and a federal regulation listed as applying when it doesn't. Then I did a life cycle assessment of the rock salt used for deicing, and wrote an industrial stormwater pollution prevention plan (SWPPP) with a marked-up site map, pollutant sources, a team with assigned duties, and controls.</p>
+              <h4>What I took from it</h4>
+              <p>Once chloride gets into water, there's no practical way to take it back out. So the biggest wins come from the stages the facility controls directly: covering the salt pile, training the crew on smart salting, and sweeping up and reusing leftover salt. I also learned to make controls measurable, like a salt-use log the EMS can track.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>ISO 14001 auditing</li><li>Life cycle assessment</li><li>Stormwater (SWPPP)</li><li>Pollution prevention</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="risk">
-          <p class="case-kicker">ENHS 315 &middot; Risk Assessment in Environmental Health and Safety</p>
-          <h3>Human Health Risk Assessment: Portable Butane Stove</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>A family cooking on a Camp Chef butane stove at a campsite. These stoves are easy to use, so many people never read the label or the manual.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">ENHS 315 &middot; Risk Assessment in Environmental Health and Safety</p>
+              <h3>Human Health Risk Assessment: Portable Butane Stove</h3>
+              <p class="case-summary">Carbon monoxide came out as the top risk, and the main controls return about $6.70 per dollar spent.</p>
+            </div>
+            
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Followed the EPA's risk assessment process from start to finish: planning and scoping, hazard identification from the safety data sheet, dose-response, exposure assessment, and risk characterization. I used eight risk analysis methods, including a what-if analysis, and ranked six hazards by severity and likelihood. The top risk was carbon monoxide poisoning if the stove gets moved into a camper or tent on a rainy night (High). Flash fire from leaked gas came next (Moderate).</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>Most of the fix comes down to where and when the stove gets used, not buying more gear. A no-cook plan for rainy nights, a CO alarm as backup, and the manual's leak-check rules bring every hazard down to Low or Moderate, and the main CO controls save about $6.70 for every dollar they cost. I also learned to label controls honestly. Cooking outside lowers exposure but doesn't remove the hazard, so it counts as an administrative control, not elimination.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Risk assessment</span>
-            <span class="tag">Hierarchy of controls</span>
-            <span class="tag">Cost-benefit analysis</span>
-            <span class="tag">SDS review</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-3">Read the full project</button>
+          <div class="case-body" id="case-body-3" hidden>
+            <div class="case-body-inner">
+              <h4>The scenario</h4>
+              <p>A family cooking on a Camp Chef butane stove at a campsite. These stoves are easy to use, so many people never read the label or the manual.</p>
+              <h4>What I did</h4>
+              <p>Followed the EPA's risk assessment process from start to finish: planning and scoping, hazard identification from the safety data sheet, dose-response, exposure assessment, and risk characterization. I used eight risk analysis methods, including a what-if analysis, and ranked six hazards by severity and likelihood. The top risk was carbon monoxide poisoning if the stove gets moved into a camper or tent on a rainy night (High). Flash fire from leaked gas came next (Moderate).</p>
+              <h4>What I took from it</h4>
+              <p>Most of the fix comes down to where and when the stove gets used, not buying more gear. A no-cook plan for rainy nights, a CO alarm as backup, and the manual's leak-check rules bring every hazard down to Low or Moderate, and the main CO controls save about $6.70 for every dollar they cost. I also learned to label controls honestly. Cooking outside lowers exposure but doesn't remove the hazard, so it counts as an administrative control, not elimination.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Risk assessment</li><li>Hierarchy of controls</li><li>Cost-benefit analysis</li><li>SDS review</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="hygiene">
-          <p class="case-kicker">ENHS 400 &middot; Ergonomics and Human Factors</p>
-          <h3>Grocery Cashier Ergonomics: From Injury Data to Training</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>Grocery store cashiers who lift heavy, bulky items like cases of water and big bags of pet food over the scanner, on top of a job that's already very repetitive.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">ENHS 400 &middot; Ergonomics and Human Factors</p>
+              <h3>Grocery Cashier Ergonomics: From Injury Data to Training</h3>
+              <p class="case-summary">Ten years of injury claims turned into a safer, faster way to scan heavy items.</p>
+            </div>
+            <img class="case-thumb" src="img/cashier-claims-chart.png" width="1254" height="624" alt="" loading="lazy" />
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Analyzed 10 years of Washington State workers' compensation data for cashiers. Claims dropped after 2019, but the average cost per claim jumped about 74% and stayed high, and strain-type injuries made up about a third of claims from 2018 to 2022. I also flagged a year that looked duplicated in the data. Next, I broke the heavy-item task into steps with a hierarchical task analysis and recommended controls. Then I designed a short huddle training on scanning heavy items in the cart with a cordless handheld scanner, with supervisors checking for it on the floor about a week later.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>The safe method has to be the fast method. If scanning in the cart takes longer than lifting, a rushed cashier will lift. That one idea shaped every control I recommended.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Ergonomics</span>
-            <span class="tag">Data analysis</span>
-            <span class="tag">Task analysis</span>
-            <span class="tag">Training design (ADDIE)</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-4">Read the full project</button>
+          <div class="case-body" id="case-body-4" hidden>
+            <div class="case-body-inner">
+            <figure class="case-figure">
+              <img src="img/cashier-claims-chart.png" width="1254" height="624" alt="Combo chart of cashier workers&#x27; compensation claims and average cost per claim in Washington State, 2013 to 2022" loading="lazy" />
+              <figcaption>My chart of the Washington State claims data. Claims dipped after 2019 while the cost per claim climbed.</figcaption>
+            </figure>
+              <h4>The scenario</h4>
+              <p>Grocery store cashiers who lift heavy, bulky items like cases of water and big bags of pet food over the scanner, on top of a job that's already very repetitive.</p>
+              <h4>What I did</h4>
+              <p>Analyzed 10 years of Washington State workers' compensation data for cashiers. Claims dropped after 2019, but the average cost per claim jumped about 74% and stayed high, and strain-type injuries made up about a third of claims from 2018 to 2022. I also flagged a year that looked duplicated in the data. Next, I broke the heavy-item task into steps with a hierarchical task analysis and recommended controls. Then I designed a short huddle training on scanning heavy items in the cart with a cordless handheld scanner, with supervisors checking for it on the floor about a week later.</p>
+              <h4>What I took from it</h4>
+              <p>The safe method has to be the fast method. If scanning in the cart takes longer than lifting, a rushed cashier will lift. That one idea shaped every control I recommended.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Ergonomics</li><li>Data analysis</li><li>Task analysis</li><li>Training design (ADDIE)</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="environmental">
-          <p class="case-kicker">ENHS 340 &middot; Environmental Technology and Control</p>
-          <h3>Hexavalent Chromium: Sampling Plan, Release Report, and Cleanup</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>A hypothetical chrome plating facility needed a plan for finding hexavalent chromium (Cr (VI)) in groundwater, workplace air, and surface soil. In a follow-up scenario, a forklift punctured drums of chromic acid, and about 6,000 pounds of Cr (VI) reached the soil over roughly 24 hours before anyone noticed.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">ENHS 340 &middot; Environmental Technology and Control</p>
+              <h3>Hexavalent Chromium: Sampling Plan, Release Report, and Cleanup</h3>
+              <p class="case-summary">Sampling plan, CERCLA release report, and cleanup notes for a chromium spill.</p>
+            </div>
+            
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Wrote a step-by-step sampling procedure for each medium (EPA Method 218.6 for groundwater, NIOSH Method 7600 for air, and EPA SW-846 Method 3060A for soil), with sample IDs and chain-of-custody tables. Then I wrote the release report. The spill was above the 5,000 pound CERCLA reportable quantity, so it called for National Response Center, LEPC, and state notification, and I assigned RCRA waste code D007 through TCLP testing. Last, I wrote cleanup field notes for a technician: dig out the worst surface soil, treat it with ferrous sulfate to turn Cr (VI) into the less toxic Cr (III), and treat deeper soil in place with in situ chemical reduction.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>Regulation is uneven across media. OSHA sets a workplace air limit of 5 &micro;g/m&sup3; as an 8-hour average, but I found no enforceable federal or North Carolina soil standard. A cleanup plan also only works if the people around it understand it, so I added plain-language talking points for the owner and the neighbors.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Environmental sampling</span>
-            <span class="tag">RCRA &amp; CERCLA</span>
-            <span class="tag">Release reporting</span>
-            <span class="tag">Remediation planning</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-5">Read the full project</button>
+          <div class="case-body" id="case-body-5" hidden>
+            <div class="case-body-inner">
+              <h4>The scenario</h4>
+              <p>A hypothetical chrome plating facility needed a plan for finding hexavalent chromium (Cr (VI)) in groundwater, workplace air, and surface soil. In a follow-up scenario, a forklift punctured drums of chromic acid, and about 6,000 pounds of Cr (VI) reached the soil over roughly 24 hours before anyone noticed.</p>
+              <h4>What I did</h4>
+              <p>Wrote a step-by-step sampling procedure for each medium (EPA Method 218.6 for groundwater, NIOSH Method 7600 for air, and EPA SW-846 Method 3060A for soil), with sample IDs and chain-of-custody tables. Then I wrote the release report. The spill was above the 5,000 pound CERCLA reportable quantity, so it called for National Response Center, LEPC, and state notification, and I assigned RCRA waste code D007 through TCLP testing. Last, I wrote cleanup field notes for a technician: dig out the worst surface soil, treat it with ferrous sulfate to turn Cr (VI) into the less toxic Cr (III), and treat deeper soil in place with in situ chemical reduction.</p>
+              <h4>What I took from it</h4>
+              <p>Regulation is uneven across media. OSHA sets a workplace air limit of 5 &micro;g/m&sup3; as an 8-hour average, but I found no enforceable federal or North Carolina soil standard. A cleanup plan also only works if the people around it understand it, so I added plain-language talking points for the owner and the neighbors.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Environmental sampling</li><li>RCRA &amp; CERCLA</li><li>Release reporting</li><li>Remediation planning</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="fire">
-          <p class="case-kicker">ENHS 320 &middot; Incident Response and Investigation</p>
-          <h3>Propane Incident Investigations</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>Two real incidents, both involving propane: a fatal flash fire in a Nebraska hog farrowing shed (Nebraska FACE Investigation 02NE004) and the 2007 Little General Store explosion in Ghent, West Virginia (CSB Report 2007-04-I-WV).</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">ENHS 320 &middot; Incident Response and Investigation</p>
+              <h3>Propane Incident Investigations</h3>
+              <p class="case-summary">Root cause analysis of a farm flash fire and a convenience store explosion.</p>
+            </div>
+            <img class="case-thumb" src="img/propane-farm-diagram.jpg" width="1200" height="927" alt="" loading="lazy" />
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>For the farm fire, I completed an incident investigation form covering the sequence of events and sorted the causes into superficial and underlying. A cracked shut-off valve was the surface cause. Taking the cracked valve off and reconnecting the pipe with no shut-off, and running a ventilation fan on low, were the deeper ones. For the Ghent explosion, I ran five analyses on the same incident: a timeline, a root cause analysis, a what-if analysis, Five Whys, and a cause-and-effect tree. Then I ranked my recommendations.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>The Five Whys and the root cause analysis kept landing on the same roots, mostly gaps in training and supervision, which showed me how the methods back each other up. My top recommendation was formal certification and enforced supervision for propane technicians, followed by tighter tank installation audits and annual propane-specific training for responders. The what-if analysis was the most useful to me, since it asks which safeguards should have caught the problem earlier.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Incident investigation</span>
-            <span class="tag">Root cause analysis</span>
-            <span class="tag">What-if &amp; Five Whys</span>
-            <span class="tag">Corrective actions</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-6">Read the full project</button>
+          <div class="case-body" id="case-body-6" hidden>
+            <div class="case-body-inner">
+            <figure class="case-figure">
+              <img src="img/propane-farm-diagram.jpg" width="1200" height="927" alt="Floor plan of the hog farrowing shed showing the propane tank, heaters, fan, and where the flash fire happened" loading="lazy" />
+              <figcaption>Floor plan of the farrowing shed used in the farm fire investigation.</figcaption>
+            </figure>
+              <h4>The scenario</h4>
+              <p>Two real incidents, both involving propane: a fatal flash fire in a Nebraska hog farrowing shed (Nebraska FACE Investigation 02NE004) and the 2007 Little General Store explosion in Ghent, West Virginia (CSB Report 2007-04-I-WV).</p>
+              <h4>What I did</h4>
+              <p>For the farm fire, I completed an incident investigation form covering the sequence of events and sorted the causes into superficial and underlying. A cracked shut-off valve was the surface cause. Taking the cracked valve off and reconnecting the pipe with no shut-off, and running a ventilation fan on low, were the deeper ones. For the Ghent explosion, I ran five analyses on the same incident: a timeline, a root cause analysis, a what-if analysis, Five Whys, and a cause-and-effect tree. Then I ranked my recommendations.</p>
+              <h4>What I took from it</h4>
+              <p>The Five Whys and the root cause analysis kept landing on the same roots, mostly gaps in training and supervision, which showed me how the methods back each other up. My top recommendation was formal certification and enforced supervision for propane technicians, followed by tighter tank installation audits and annual propane-specific training for responders. The what-if analysis was the most useful to me, since it asks which safeguards should have caught the problem earlier.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Incident investigation</li><li>Root cause analysis</li><li>What-if &amp; Five Whys</li><li>Corrective actions</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="fire">
-          <p class="case-kicker">ENHS 320 &middot; Incident Response and Investigation</p>
-          <h3>Emergency Action and Business Continuity Plan</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>Using lessons from the Ghent explosion, I built a plan framework for a fictional small-town convenience store with a propane tank and cylinder exchange.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">ENHS 320 &middot; Incident Response and Investigation</p>
+              <h3>Emergency Action and Business Continuity Plan</h3>
+              <p class="case-summary">An evacuate-first emergency plan for a small store with a propane exchange.</p>
+            </div>
+            
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Chose an Emergency Action Plan under OSHA 29 CFR 1910.38, since store employees are not trained to stop a propane leak or fight a propane fire. The core rule is evacuate first: employees report, call 911, get everyone out, and account for people. The plan scales through three response levels, from a minor outside leak to a fire or explosion, and ties each part to the OSHA, EPA, and NFPA requirements that apply. I also added business continuity steps, since a small-town store may be the only nearby source of fuel, groceries, and propane.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>The Ghent investigation turned into planning rules. Vapor built up for about 28 minutes with nobody evacuating, so the plan treats any propane release as an evacuation. Writing it showed me how an investigation's findings become procedures people can actually follow.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Emergency planning</span>
-            <span class="tag">OSHA, EPA &amp; NFPA compliance</span>
-            <span class="tag">Hazard &amp; risk ranking</span>
-            <span class="tag">Business continuity</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-7">Read the full project</button>
+          <div class="case-body" id="case-body-7" hidden>
+            <div class="case-body-inner">
+              <h4>The scenario</h4>
+              <p>Using lessons from the Ghent explosion, I built a plan framework for a fictional small-town convenience store with a propane tank and cylinder exchange.</p>
+              <h4>What I did</h4>
+              <p>Chose an Emergency Action Plan under OSHA 29 CFR 1910.38, since store employees are not trained to stop a propane leak or fight a propane fire. The core rule is evacuate first: employees report, call 911, get everyone out, and account for people. The plan scales through three response levels, from a minor outside leak to a fire or explosion, and ties each part to the OSHA, EPA, and NFPA requirements that apply. I also added business continuity steps, since a small-town store may be the only nearby source of fuel, groceries, and propane.</p>
+              <h4>What I took from it</h4>
+              <p>The Ghent investigation turned into planning rules. Vapor built up for about 28 minutes with nobody evacuating, so the plan treats any propane release as an evacuation. Writing it showed me how an investigation's findings become procedures people can actually follow.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Emergency planning</li><li>OSHA, EPA &amp; NFPA compliance</li><li>Hazard &amp; risk ranking</li><li>Business continuity</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="environmental">
-          <p class="case-kicker">Chem 297 &middot; Environmental Chemistry</p>
-          <h3>Superfund Site Profile: NC State University Lot 86, Farm Unit #1</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>A real 1.5-acre Superfund site on the NC State campus in Raleigh, where science lab and agricultural research waste was buried in trenches between 1969 and 1980. The EPA added it to the National Priorities List in 1986.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">Chem 297 &middot; Environmental Chemistry</p>
+              <h3>Superfund Site Profile: NC State University Lot 86, Farm Unit #1</h3>
+              <p class="case-summary">Traced an NC State Superfund site from buried lab waste to cleanup.</p>
+            </div>
+            
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Used EPA site profiles and Five-Year Review records to trace the site from start to finish: what was dumped (solvents, pesticides, heavy metals, acids, PCBs, PAHs, and low-level radioactive material), which media were contaminated (soil and groundwater), and how the cleanup worked. The EPA's 1996 plan treated and capped the soil, which was finished in 1999, and extracted and treated the groundwater, with that system completed in 2006. Land use and groundwater restrictions and a fence remain in place.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>The chemistry explains the site's behavior. Volatile organic compounds like TCE do not bind well to soil, so they travel far in groundwater, while PCBs and PAHs break down slowly and can linger for decades. I also looked at what could have happened without a cleanup, including TCE exposure through drinking water or vapor in buildings, with more than 200,000 people living within five miles. The 2023 review found the site now meets all four Superfund performance measures.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Environmental chemistry</span>
-            <span class="tag">Contaminant fate and transport</span>
-            <span class="tag">Remediation review</span>
-            <span class="tag">EPA record research</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-8">Read the full project</button>
+          <div class="case-body" id="case-body-8" hidden>
+            <div class="case-body-inner">
+              <h4>The scenario</h4>
+              <p>A real 1.5-acre Superfund site on the NC State campus in Raleigh, where science lab and agricultural research waste was buried in trenches between 1969 and 1980. The EPA added it to the National Priorities List in 1986.</p>
+              <h4>What I did</h4>
+              <p>Used EPA site profiles and Five-Year Review records to trace the site from start to finish: what was dumped (solvents, pesticides, heavy metals, acids, PCBs, PAHs, and low-level radioactive material), which media were contaminated (soil and groundwater), and how the cleanup worked. The EPA's 1996 plan treated and capped the soil, which was finished in 1999, and extracted and treated the groundwater, with that system completed in 2006. Land use and groundwater restrictions and a fence remain in place.</p>
+              <h4>What I took from it</h4>
+              <p>The chemistry explains the site's behavior. Volatile organic compounds like TCE do not bind well to soil, so they travel far in groundwater, while PCBs and PAHs break down slowly and can linger for decades. I also looked at what could have happened without a cleanup, including TCE exposure through drinking water or vapor in buildings, with more than 200,000 people living within five miles. The 2023 review found the site now meets all four Superfund performance measures.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Environmental chemistry</li><li>Contaminant fate and transport</li><li>Remediation review</li><li>EPA record research</li></ul>
+            </div>
           </div>
         </article>
-
         <article class="case" data-topic="risk">
-          <p class="case-kicker">WRTG 393 &middot; Advanced Technical Writing</p>
-          <h3>Cybersecurity Risk Report for a Small Hotel</h3>
-          <div class="case-row">
-            <p class="case-label">The scenario</p>
-            <p>A fictional small hotel with an open WiFi network, no firewall or antivirus, secondhand 2013 security cameras still on their factory-default logins, and no technology policy or staff training.</p>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-course">WRTG 393 &middot; Advanced Technical Writing</p>
+              <h3>Cybersecurity Risk Report for a Small Hotel</h3>
+              <p class="case-summary">A plain-language report that turns a hotel's IT gaps into cheap, quick fixes.</p>
+            </div>
+            
           </div>
-          <div class="case-row">
-            <p class="case-label">What I did</p>
-            <p>Wrote a report to the hotel owner from the point of view of a front desk employee. It opens with an executive summary, explains three problems, and pairs each one with a low-cost fix: password-protect the WiFi, split guest and business networks, and add a firewall, antivirus, and automatic updates. Change the camera logins right away and plan to replace the cameras. Create a one-page technology policy and give a short annual training. I used tables and a figure to compare what the hotel does now with what it should do.</p>
-          </div>
-          <div class="case-row">
-            <p class="case-label">What I took from it</p>
-            <p>The reader was a business owner, not an IT person, so every risk got an everyday comparison and every problem got a fix that is cheap and quick. Several of the steps can be done in a single afternoon. It showed me how to turn a technical risk into a decision someone can act on.</p>
-          </div>
-          <div class="tag-row">
-            <span class="tag">Technical writing</span>
-            <span class="tag">Risk communication</span>
-            <span class="tag">Cybersecurity basics</span>
-            <span class="tag">Policy drafting</span>
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-body-9">Read the full project</button>
+          <div class="case-body" id="case-body-9" hidden>
+            <div class="case-body-inner">
+              <h4>The scenario</h4>
+              <p>A fictional small hotel with an open WiFi network, no firewall or antivirus, secondhand 2013 security cameras still on their factory-default logins, and no technology policy or staff training.</p>
+              <h4>What I did</h4>
+              <p>Wrote a report to the hotel owner from the point of view of a front desk employee. It opens with an executive summary, explains three problems, and pairs each one with a low-cost fix: password-protect the WiFi, split guest and business networks, and add a firewall, antivirus, and automatic updates. Change the camera logins right away and plan to replace the cameras. Create a one-page technology policy and give a short annual training. I used tables and a figure to compare what the hotel does now with what it should do.</p>
+              <h4>What I took from it</h4>
+              <p>The reader was a business owner, not an IT person, so every risk got an everyday comparison and every problem got a fix that is cheap and quick. Several of the steps can be done in a single afternoon. It showed me how to turn a technical risk into a decision someone can act on.</p>
+              <ul class="case-tags" aria-label="Skills used"><li>Technical writing</li><li>Risk communication</li><li>Cybersecurity basics</li><li>Policy drafting</li></ul>
+            </div>
           </div>
         </article>
+        </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
-    <section id="experience">
+    <section id="experience" class="reveal">
       <div class="container">
-        <h2 class="section-label">Work Experience</h2>
+        <h2>Experience</h2>
         <div class="timeline">
           <div class="tl-entry">
             <p class="tl-date">December 2021 to May 2026</p>
-            <p class="tl-title">DOT Job Coordinator &amp; Safety Assistant</p>
-            <p class="tl-org">Nucor Corporation</p>
-            <ul class="tl-bullets">
-              <li>Managed DOT compliance documentation and job coordination in a large-scale industrial manufacturing environment</li>
-              <li>Supported safety program administration including hazard identification and recordkeeping</li>
-              <li>Worked on safety audits, PPE inspections, training, and corrective action tracking</li>
-              <li>Used AutoCAD daily for rebar detailing</li>
-              <li>Contributed to Women in Manufacturing (WiM) NC subcommittee, co-organizing professional development events</li>
+            <p class="tl-title">DOT Job Coordinator and Safety Assistant</p>
+            <p class="tl-org">Nucor Corporation, Benson, NC</p>
+            <ul>
+              <li>Coordinated DOT compliance for 6 to 12 rebar projects at a time, keeping driver and shipping records audit-ready</li>
+              <li>Supported the safety manager across three North Carolina facilities of about 20 to 50 employees each, doing safety walks and tracking findings to closure</li>
+              <li>Gave monthly safety talks at each site, ran PPE inspections, coordinated safety training, and helped put new safety ideas into practice</li>
+              <li>Detailed rebar in AutoCAD daily, working with project managers, engineering, and operations</li>
+              <li>Served on the Women in Manufacturing (WiM) NC subcommittee, co-organizing professional development events</li>
             </ul>
           </div>
           <div class="tl-entry">
             <p class="tl-date">October 2020 to November 2021</p>
             <p class="tl-title">Quality Assurance Specialist</p>
             <p class="tl-org">Aisin (formerly AW North Carolina), Durham, NC</p>
-            <ul class="tl-bullets">
+            <ul>
               <li>Inspected parts on three transmission lines (truck, SUV, and minivan), with a QA check at the start of the shift, mid-shift, and at the end of the shift</li>
               <li>Used calibrated measuring tools to check part quality, with checks ranging from about 3 minutes to nearly an hour depending on the part</li>
               <li>Brought questionable parts to the engineering group, who decided whether the part was safe to use</li>
-              <li>Worked in required PPE (steel-toe boots, safety glasses over prescription glasses, face shield, and mask) and joined start-of-shift briefings on plant updates and changes</li>
+              <li>Followed and enforced COVID-19 health precautions on the floor, worked in required PPE, and joined start-of-shift briefings on plant updates and changes</li>
               <li>Moved from the production line to QA after about six months, then volunteered for Aisin's worldwide employee skills competition, a set of timed stations that included leveling a granite slab, fitting gaskets onto gears, and precision measurement, where I was among the top performers for speed and accuracy</li>
             </ul>
           </div>
-          <!-- Add future roles above this comment -->
         </div>
       </div>
     </section>
 
-    <!-- CERTIFICATIONS -->
-    <section id="certifications">
+    <section id="certifications" class="reveal">
       <div class="container">
-        <h2 class="section-label">Certifications &amp; Training</h2>
-        <div class="cert-grid">
-          <div class="cert-card">
-            <span class="cert-badge">Active</span>
-            <p class="cert-name">OSHA-30</p>
-            <p class="cert-detail">General Industry</p>
+        <h2>Certifications and roadmap</h2>
+        <p class="section-lead prose">Where I am on the way to becoming a Certified Safety Professional.</p>
+        <ol class="track" aria-label="Credential roadmap" style="--progress: 34%; --progress-v: 36%;">
+            <li class="stop stop-done">
+              <span class="stop-marker" aria-hidden="true"></span>
+              <p class="stop-status">Done</p>
+              <p class="stop-name">OSHA 30-Hour General Industry</p>
+              <p class="stop-detail">Earned October 2025</p>
+            </li>
+            <li class="stop stop-done">
+              <span class="stop-marker" aria-hidden="true"></span>
+              <p class="stop-status">Done</p>
+              <p class="stop-name">OSHA 30-Hour Construction</p>
+              <p class="stop-detail">Earned December 2026</p>
+            </li>
+            <li class="stop stop-now">
+              <span class="stop-marker" aria-hidden="true"></span>
+              <p class="stop-status">In progress</p>
+              <p class="stop-name">MESH Certificate</p>
+              <p class="stop-detail">With NC State IES and the NC Department of Labor</p>
+            </li>
+            <li class="stop stop-now">
+              <span class="stop-marker" aria-hidden="true"></span>
+              <p class="stop-status">In progress</p>
+              <p class="stop-name">Google Data Analytics</p>
+              <p class="stop-detail">For tracking incident rates and safety trends</p>
+            </li>
+            <li class="stop stop-next">
+              <span class="stop-marker" aria-hidden="true"></span>
+              <p class="stop-status">Up next</p>
+              <p class="stop-name">B.S. in Environmental Health and Safety</p>
+              <p class="stop-detail">UMGC, finishing Spring 2027</p>
+            </li>
+            <li class="stop stop-goal">
+              <span class="stop-marker" aria-hidden="true"></span>
+              <p class="stop-status">Goal</p>
+              <p class="stop-name">Certified Safety Professional (CSP)</p>
+              <p class="stop-detail">The finish line, after graduation</p>
+            </li>
+        </ol>
+        <div class="also">
+          <h3>Also certified</h3>
+          <ul>
+            <li>DOT Compliance<span>Hazardous Materials Transportation</span></li>
+            <li>First Aid / CPR / AED<span>American Heart Association Heartsaver, issued June 2025</span></li>
+            <li>MTA: Security Fundamentals<span>Microsoft Technology Associate, earned 2021</span></li>
+            <li>SCCA Flag and Communications<span>Sports Car Club of America</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="volunteer" class="reveal">
+      <div class="container">
+        <h2>Volunteer and field experience</h2>
+        <p class="section-lead prose">With the Sports Car Club of America (SCCA) at Virginia International Raceway, I put EHS principles to work in a fast, high-stakes setting.</p>
+        <div class="race-card">
+          <h3>Grid operations</h3>
+          <p>Pre-race vehicle safety inspections (stickers, harnesses, and fluid leaks), spill and hazmat response, driver direction, black flag enforcement, and staging 20 to 50 cars with a three-person team.</p>
+        </div>
+        <div class="race-card">
+          <h3>Timing and scoring</h3>
+          <p>Manual lap tracking, grid sheet printing, and transponder troubleshooting in the race tower during live events, where accuracy under time pressure matters. Earned the SCCA Flag and Communications (F&amp;C) certification.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Safety and compliance</h3>
+            <ul><li>OSHA standards</li><li>DOT coordination</li><li>Regulatory compliance</li><li>Safety inspections and audits</li><li>Incident investigation</li><li>Emergency response</li><li>Hazmat response</li><li>Fire and life safety (NFPA 30)</li></ul>
           </div>
-          <div class="cert-card">
-            <span class="cert-badge">Active</span>
-            <p class="cert-name">OSHA-30</p>
-            <p class="cert-detail">Construction</p>
+          <div class="skill-group">
+            <h3>Environmental</h3>
+            <ul><li>Environmental sampling plans</li><li>Environmental chemistry</li><li>ISO 14001 and EMS auditing</li><li>Stormwater (SWPPP)</li><li>Life cycle analysis</li></ul>
           </div>
-          <div class="cert-card">
-            <span class="cert-badge">Active</span>
-            <p class="cert-name">DOT Compliance</p>
-            <p class="cert-detail">Hazardous Materials Transportation</p>
+          <div class="skill-group">
+            <h3>Health and risk</h3>
+            <ul><li>Industrial hygiene and air sampling</li><li>Ergonomics and task analysis</li><li>Human health risk assessment</li><li>Hazard assessment</li></ul>
           </div>
-          <div class="cert-card">
-            <span class="cert-badge">Active</span>
-            <p class="cert-name">First Aid / CPR / AED</p>
-            <p class="cert-detail">Heartsaver, issued June 2025</p>
-          </div>
-          <div class="cert-card">
-            <span class="cert-badge">Active</span>
-            <p class="cert-name">MTA: Security Fundamentals</p>
-            <p class="cert-detail">Microsoft Technology Associate, earned 2021</p>
-          </div>
-          <div class="cert-card pending">
-            <span class="pending-badge">In Progress</span>
-            <p class="cert-name">MESH Certificate</p>
-            <p class="cert-detail">Manager of Environmental, Safety and Health, NC State IES and NC Department of Labor</p>
-          </div>
-          <div class="cert-card pending">
-            <span class="pending-badge">In Progress</span>
-            <p class="cert-name">Google Data Analytics</p>
-            <p class="cert-detail">Building skills to track incident rates and safety trends</p>
-          </div>
-          <div class="cert-card pending">
-            <span class="pending-badge">Goal</span>
-            <p class="cert-name">CSP</p>
-            <p class="cert-detail">Certified Safety Professional, after graduation</p>
+          <div class="skill-group">
+            <h3>Tools and communication</h3>
+            <ul><li>Technical writing</li><li>Training design (ADDIE)</li><li>Data analysis</li><li>AutoCAD</li><li>Team coordination</li></ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- VOLUNTEER -->
-    <section id="volunteer">
+    <section id="contact" class="reveal">
       <div class="container">
-        <h2 class="section-label">Volunteer &amp; Field Experience</h2>
-        <p style="font-size:14px; color:#4A4A46; margin-bottom:1.25rem; max-width:560px;">
-          Sports Car Club of America (SCCA) volunteer work provides direct application of EHS principles in a high-stakes, time-compressed environment. Roles include both operations and technical safety responsibilities.
-        </p>
-        <div class="scca-block">
-          <p class="scca-role">Timing &amp; Scoring</p>
-          <p class="scca-body">Manual lap tracking, grid sheet printing, and transponder troubleshooting during live race events. High-pressure tower environment requiring accuracy and composure under time constraints. Earned SCCA Flag &amp; Communications (F&amp;C) certification.</p>
-        </div>
-        <div class="scca-block">
-          <p class="scca-role">Grid Operations</p>
-          <p class="scca-body">Pre-race vehicle safety inspections, spill and hazmat response, driver direction, black flag protocol enforcement, and coordination of 20&ndash;50 vehicles with a small team. Direct application of emergency response procedures and safety compliance standards.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills">
-      <div class="container">
-        <h2 class="section-label">Skills &amp; Competencies</h2>
-        <div class="skill-grid">
-          <div class="skill-item"><span class="skill-dot"></span>Regulatory Compliance</div>
-          <div class="skill-item"><span class="skill-dot"></span>Hazard Assessment</div>
-          <div class="skill-item"><span class="skill-dot"></span>DOT Coordination</div>
-          <div class="skill-item"><span class="skill-dot"></span>Technical Writing</div>
-          <div class="skill-item"><span class="skill-dot"></span>Emergency Response</div>
-          <div class="skill-item"><span class="skill-dot"></span>Incident Investigation</div>
-          <div class="skill-item"><span class="skill-dot"></span>Environmental Sampling Plans</div>
-          <div class="skill-item"><span class="skill-dot"></span>Environmental Chemistry</div>
-          <div class="skill-item"><span class="skill-dot"></span>Life Cycle Analysis</div>
-          <div class="skill-item"><span class="skill-dot"></span>Safety Inspections</div>
-          <div class="skill-item"><span class="skill-dot"></span>AutoCAD</div>
-          <div class="skill-item"><span class="skill-dot"></span>Data Analysis</div>
-          <div class="skill-item"><span class="skill-dot"></span>Team Coordination</div>
-          <div class="skill-item"><span class="skill-dot"></span>Hazmat Response</div>
-          <div class="skill-item"><span class="skill-dot"></span>OSHA Standards</div>
-          <div class="skill-item"><span class="skill-dot"></span>Industrial Hygiene &amp; Air Sampling</div>
-          <div class="skill-item"><span class="skill-dot"></span>Ergonomics &amp; Task Analysis</div>
-          <div class="skill-item"><span class="skill-dot"></span>Human Health Risk Assessment</div>
-          <div class="skill-item"><span class="skill-dot"></span>ISO 14001 &amp; EMS Auditing</div>
-          <div class="skill-item"><span class="skill-dot"></span>Stormwater (SWPPP)</div>
-          <div class="skill-item"><span class="skill-dot"></span>Fire &amp; Life Safety (NFPA 30)</div>
-          <div class="skill-item"><span class="skill-dot"></span>Training Design (ADDIE)</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact">
-      <div class="container">
-        <h2 class="section-label">Contact</h2>
-        <p style="font-size:15px; color:#4A4A46; max-width:480px;">
-          Open to EHS, compliance, and environmental health roles in manufacturing, pharmaceutical, and industrial settings, in the Raleigh-Durham area and beyond. Feel free to reach out.
-        </p>
+        <h2>Contact</h2>
+        <p class="prose" style="color: var(--muted);">I'm open to EHS, compliance, and environmental health roles in manufacturing, pharmaceutical, and industrial settings, in the Raleigh-Durham area and beyond. I'd love to hear from you.</p>
         <div class="contact-row">
-          <a href="https://www.linkedin.com/in/mollybowens" class="contact-link" target="_blank" rel="noopener noreferrer">
-            LinkedIn &rarr;
-          </a>
-          <a href="mailto:ncsumbo@gmail.com" class="contact-link">
-            Email &rarr;
-          </a>
-          <!-- RESUME BUTTON: upload your EHS & Compliance resume PDF to the repo as Molly-Owens-Resume.pdf, then delete the comment markers on the next three lines.
-          <a href="Molly-Owens-Resume.pdf" class="contact-link" target="_blank" rel="noopener noreferrer">
-            Resume (PDF) &darr;
-          </a>
-          -->
+          <a class="btn btn-primary" href="mailto:ncsumbo@gmail.com">Email me</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/mollybowens" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-secondary" href="Molly-Owens-Resume.pdf" download>Download my resume (PDF)</a>
         </div>
       </div>
     </section>
@@ -1048,20 +852,121 @@
   </main>
 
   <footer>
-    <p>This portfolio is a living document and will grow with new coursework, certifications, and experience. Last updated December 2026.</p>
+    <p>This portfolio grows with new coursework, certifications, and experience. Last updated December 2026.</p>
   </footer>
+
+  <button type="button" class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
 
   <script>
     (function () {
-      var buttons = document.querySelectorAll('.filter-btn');
-      var cases = document.querySelectorAll('#work .case');
-      buttons.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var f = btn.getAttribute('data-filter');
-          buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-          cases.forEach(function (c) {
-            c.hidden = !(f === 'all' || c.getAttribute('data-topic') === f);
+      var root = document.documentElement;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Dark mode switch
+      var toggle = document.querySelector('.theme-toggle');
+      function labelToggle() {
+        var dark = root.getAttribute('data-theme') === 'dark';
+        toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      }
+      labelToggle();
+      toggle.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        labelToggle();
+      });
+
+      // Stats count up once on load
+      var nums = document.querySelectorAll('[data-count]');
+      if (!reduce) {
+        nums.forEach(function (el) {
+          var end = parseInt(el.getAttribute('data-count'), 10);
+          var start = null;
+          el.textContent = '0';
+          function step(t) {
+            if (!start) start = t;
+            var p = Math.min((t - start) / 900, 1);
+            el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+            if (p < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        });
+      }
+
+      // Gentle section reveal
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !reduce) {
+        var ro = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('is-visible'); ro.unobserve(e.target); }
           });
+        }, { rootMargin: '0px 0px -8% 0px' });
+        reveals.forEach(function (s) { ro.observe(s); });
+      } else {
+        reveals.forEach(function (s) { s.classList.add('is-visible'); });
+      }
+
+      // Highlight the section you're in
+      var links = document.querySelectorAll('.nav-links a');
+      var map = {};
+      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+      if ('IntersectionObserver' in window) {
+        var no = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting && map[e.target.id]) {
+              links.forEach(function (a) { a.removeAttribute('aria-current'); });
+              map[e.target.id].setAttribute('aria-current', 'true');
+            }
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        Object.keys(map).forEach(function (id) {
+          var s = document.getElementById(id);
+          if (s) no.observe(s);
+        });
+      }
+
+      // Back to top
+      var top = document.querySelector('.to-top');
+      window.addEventListener('scroll', function () {
+        top.classList.toggle('show', window.scrollY > 700);
+      }, { passive: true });
+      top.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      });
+
+      // Project cards open and close
+      document.querySelectorAll('.case-toggle').forEach(function (btn) {
+        var body = document.getElementById(btn.getAttribute('aria-controls'));
+        btn.addEventListener('click', function () {
+          var open = btn.getAttribute('aria-expanded') === 'true';
+          if (open) {
+            btn.setAttribute('aria-expanded', 'false');
+            btn.textContent = 'Read the full project';
+            if (reduce || !body.animate) { body.hidden = true; return; }
+            var h = body.scrollHeight;
+            body.animate([{ height: h + 'px' }, { height: '0px' }], { duration: 220, easing: 'ease-in' })
+              .onfinish = function () { body.hidden = true; };
+          } else {
+            body.hidden = false;
+            btn.setAttribute('aria-expanded', 'true');
+            btn.textContent = 'Show less';
+            if (reduce || !body.animate) return;
+            var h2 = body.scrollHeight;
+            body.animate([{ height: '0px', opacity: 0 }, { height: h2 + 'px', opacity: 1 }], { duration: 280, easing: 'ease-out' });
+          }
+        });
+      });
+
+      // Topic filters
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var cases = document.querySelectorAll('.case');
+      filterBtns.forEach(function (fb) {
+        fb.addEventListener('click', function () {
+          var f = fb.getAttribute('data-filter');
+          filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === fb ? 'true' : 'false'); });
+          cases.forEach(function (c) { c.hidden = !(f === 'all' || c.getAttribute('data-topic') === f); });
         });
       });
     })();
