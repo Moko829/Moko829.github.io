@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Molly Owens | EHS &amp; Compliance Professional</title>
   <meta name="description" content="Molly Owens is an EHS and compliance professional in Clayton, NC with 5+ years in manufacturing, two OSHA-30 cards, and a UMGC B.S. in Environmental Health and Safety (Spring 2027). See her project work." />
-  <meta name="theme-color" content="#0B3D2C" />
+  <meta name="theme-color" content="#1B3566" />
 
   <!-- Link preview (LinkedIn, text messages, email) -->
   <meta property="og:type" content="website" />
@@ -15,10 +15,10 @@
   <meta property="og:image" content="https://moko829.github.io/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2300704A'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%231B3566'/%3E%3Crect x='6' y='6' width='52' height='52' rx='2' fill='none' stroke='%23E7EEF8' stroke-width='2'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='32' font-weight='700' text-anchor='middle' fill='%23F5C518'%3EM%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..700&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
 
   <script>
     (function () {
@@ -33,414 +33,254 @@
   </script>
 
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* Hallmark · shape: drawing set, a blueprint title-block hero, schedules and sheets below, a blueprint contact sheet to close · genre: editorial · theme: custom · job: hire · idea: "The site is Molly's own drawing set: each section is a sheet, and the facts sit in a title block, the way she worked for years as a rebar detailer." · vibe: "exact, field-tested, warm, a little race day"
+ * paper: oklch(98.5% 0.003 250) · accent: oklch(86% 0.17 92) · display: Archivo semi-expanded · body: Public Sans · hero: a blueprint sheet with zone ticks and a CAD crosshair; name and one sentence left, Detail A (Hairline calm post) right, title block of real facts across the foot · nav: edge-aligned, name left, sheet links right, scrolls sideways on phones · footer: a revision line · imagery: her headshot, her own project images, one Hairline figure · signature: the blueprint title block with "Rev. Dec 2026" and the crosshair
+ * axes: light/grotesk-wide/chromatic-yellow · posture: Restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, projects stay a long list, kept because each opens in place and filters by topic
+ * waive 24b: sub-pixel and half-box offsets that centre the crosshair on the pointer
+ * waive 26b: no disabled controls on the page
+ * waive 38iii: false positive, title-block cells are not headings
+ * waive F4: the pressed filter is a state, not a second primary button
+ * waive 67: RCRA and CERCLA are acronyms, kept as written
+ * waive 80: the user asked for a Hairline line figure of a marshal post */
+:root {
+  color-scheme: light;
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.1875rem;
+  --text-display: clamp(3rem, 6vw + 0.5rem, 5.75rem); --text-section: clamp(2rem, 2vw + 1rem, 2.875rem); --text-title: 1.25rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-micro: 120ms; --dur-short: 220ms;
+  --container: 1240px; --gutter: 48px; --gap-columns: 32px; --section-gap: 112px;
+  --color-paper: oklch(98.5% 0.003 250);
+  --color-paper-2: oklch(95.5% 0.006 250);
+  --color-ink: oklch(21% 0.02 258);
+  --color-muted: oklch(46% 0.02 258);
+  --color-rule: oklch(83% 0.012 255);
+  --color-accent: oklch(86% 0.17 92);
+  --color-accent-hover: oklch(80% 0.17 88);
+  --color-accent-ink: oklch(21% 0.02 258);
+  --color-accent-wash: color-mix(in oklab, oklch(86% 0.17 92) 22%, transparent);
+  --color-bp: oklch(33% 0.09 258);
+  --color-bp-line: oklch(93% 0.03 240);
+  --color-bp-muted: oklch(78% 0.05 245);
+  --color-bp-grid: color-mix(in oklab, oklch(93% 0.03 240) 10%, transparent);
+  --color-bp-rule: color-mix(in oklab, oklch(93% 0.03 240) 35%, transparent);
+  --color-focus: oklch(50% 0.17 255);
+  --color-white: oklch(100% 0 0);
+  --font-display: "Archivo", "Arial Narrow", sans-serif;
+  --font-body: "Public Sans", ui-sans-serif, sans-serif;
+  --radius: 3px; --rule-hair: 1px;
+}
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --color-paper: oklch(19% 0.012 255);
+  --color-paper-2: oklch(23% 0.014 255);
+  --color-ink: oklch(94% 0.008 250);
+  --color-muted: oklch(74% 0.015 250);
+  --color-rule: oklch(38% 0.015 255);
+  --color-focus: oklch(75% 0.13 255);
+  --color-accent-wash: color-mix(in oklab, oklch(86% 0.17 92) 16%, transparent);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scroll-padding-top: 72px; scroll-behavior: smooth; scrollbar-color: var(--color-muted) var(--color-paper); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+::selection { background: color-mix(in oklab, var(--color-accent) 45%, transparent); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-display); font-weight: 650; font-stretch: 112%; line-height: 1.05; letter-spacing: -0.01em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+ul, ol { margin: 0; padding: 0; }
+img { max-width: 100%; height: auto; display: block; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.skip-link { position: absolute; left: var(--space-md); top: -60px; z-index: 600; background: var(--color-ink); color: var(--color-paper); padding: var(--space-xs) var(--space-md); border-radius: var(--radius); }
+.skip-link:focus { top: var(--space-xs); }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap: 80px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap: 64px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 
-    :root {
-      --paper:      #F6F7F5;
-      --surface:    #FFFFFF;
-      --ink:        #17201C;
-      --muted:      #56625C;
-      --line:       #DCE2DE;
-      --green:      #00704A;
-      --green-deep: #0B3D2C;
-      --green-tint: #E3F1EA;
-      --yellow:     #F2B705;
-      --yellow-ink: #5A4300;
-      --focus:      #0B6BCB;
-      --display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-      --body: 'Public Sans', system-ui, sans-serif;
-    }
+/* nav */
+.nav { position: sticky; top: 0; z-index: 300; background: color-mix(in oklab, var(--color-paper) 94%, transparent); backdrop-filter: blur(6px); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.nav .container { display: flex; align-items: center; gap: var(--space-lg); min-height: 60px; }
+.nav-name { font-family: var(--font-display); font-weight: 650; font-stretch: 112%; font-size: var(--text-lg); text-decoration: none; white-space: nowrap; }
+.nav-links { display: flex; gap: var(--space-lg); list-style: none; margin-left: auto; font-size: var(--text-sm); overflow-x: auto; scrollbar-width: none; }
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a { display: block; text-decoration: none; color: var(--color-muted); padding: var(--space-md) 0 calc(var(--space-md) - 2px); border-bottom: 2px solid transparent; white-space: nowrap; transition: color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out); }
+.nav-links a:hover { color: var(--color-ink); }
+.nav-links a[aria-current="true"] { color: var(--color-ink); border-bottom-color: var(--color-accent); }
+.toggle { flex: none; width: 40px; height: 40px; display: grid; place-items: center; border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius); background: transparent; color: var(--color-ink); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out); }
+.toggle:hover { background: var(--color-paper-2); }
+.toggle svg { width: 18px; height: 18px; }
+.toggle .sun { display: none; }
+:root[data-theme=dark] .toggle .sun { display: block; } :root[data-theme=dark] .toggle .moon { display: none; }
+@media (max-width: 52rem) {
+  .nav .container { gap: var(--space-md); }
+  .nav-name { display: none; }
+  .nav-links { margin-left: 0; flex: 1; -webkit-mask-image: linear-gradient(to right, var(--color-ink) 85%, transparent); mask-image: linear-gradient(to right, var(--color-ink) 85%, transparent); padding-right: var(--space-lg); }
+}
 
-    [data-theme="dark"] {
-      --paper:      #0F1613;
-      --surface:    #17211C;
-      --ink:        #E7EDE9;
-      --muted:      #A3B0A9;
-      --line:       #2A3731;
-      --green:      #3FC28C;
-      --green-deep: #CFEBDD;
-      --green-tint: #183528;
-      --yellow:     #F2C23A;
-      --yellow-ink: #F2C23A;
-      --focus:      #7DB8FF;
-    }
+/* buttons */
+.btn { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 46px; padding: 0 var(--space-lg); border-radius: var(--radius); font-weight: 600; font-size: var(--text-md); text-decoration: none; border: 1.5px solid var(--color-ink); background: transparent; color: var(--color-ink); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); border-color: var(--color-accent-ink); }
+.btn-primary:hover { background: var(--color-accent-hover); }
+.btn-ghost:hover { background: var(--color-paper-2); }
+.btn:active { transform: translateY(1px); }
+.btn svg { width: 18px; height: 18px; }
+.on-bp .btn-ghost { color: var(--color-bp-line); border-color: var(--color-bp-line); }
+.on-bp .btn-ghost:hover { background: color-mix(in oklab, var(--color-bp-line) 12%, transparent); }
 
-    html { scroll-behavior: smooth; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* blueprint sheet (hero and contact) */
+.sheet { position: relative; background-color: var(--color-bp); color: var(--color-bp-line); border: 1.5px solid var(--color-bp); padding: var(--space-xl) var(--space-xl) 0;
+  background-image: linear-gradient(var(--color-bp-grid) 1px, transparent 1px), linear-gradient(90deg, var(--color-bp-grid) 1px, transparent 1px); background-size: 24px 24px; background-position: -1px -1px; }
+.sheet::after { content: ""; position: absolute; inset: 10px; border: 1px solid color-mix(in oklab, var(--color-bp-line) 45%, transparent); pointer-events: none; }
+.zones-x, .zones-y { position: absolute; display: flex; justify-content: space-around; font-size: 11px; color: var(--color-muted); pointer-events: none; }
+.zones-x { left: 0; right: 0; top: -22px; }
+.zones-y { top: 0; bottom: 0; left: -22px; flex-direction: column; align-items: center; width: 14px; }
+.zones-x span, .zones-y span { position: relative; }
+.zones-x span::after { content: ""; position: absolute; left: 50%; top: 16px; height: 6px; border-left: 1px solid var(--color-muted); }
+.zones-y span::after { content: ""; position: absolute; top: 50%; left: 16px; width: 6px; border-top: 1px solid var(--color-muted); }
+.title-block { position: relative; z-index: 1; display: grid; margin: var(--space-xl) calc(-1 * var(--space-xl)) 0; border-top: 1.5px solid var(--color-bp-line); background: var(--color-bp); color: var(--color-bp-line); }
+.title-block > * { padding: var(--space-sm) var(--space-md); border-left: var(--rule-hair) solid var(--color-bp-rule); }
+.title-block > :first-child { border-left: 0; }
+.title-block .k { font-size: var(--text-xs); color: var(--color-bp-muted); }
+.title-block .v { font-size: var(--text-sm); font-weight: 500; line-height: 1.4; margin-top: 2px; }
+.title-block .v a { color: var(--color-bp-line); }
+.title-block .rev { position: relative; padding-top: var(--space-lg); }
+.title-block .rev::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: repeating-linear-gradient(-45deg, var(--color-accent-ink) 0 6px, var(--color-accent) 6px 12px); }
 
-    body {
-      font-family: var(--body);
-      font-size: 16px;
-      line-height: 1.6;
-      color: var(--ink);
-      background: var(--paper);
-      -webkit-font-smoothing: antialiased;
-    }
+/* crosshair, mouse only */
+.xh { position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden; opacity: 0; transition: opacity var(--dur-micro) var(--ease-out); }
+.xh i { position: absolute; left: 0; top: 0; background: var(--color-bp-line); opacity: .55; }
+.xh .h { width: 100%; height: 1px; margin-top: -.5px; }
+.xh .v { height: 100%; width: 1px; margin-left: -.5px; }
+.xh .box { width: 12px; height: 12px; margin: -6px 0 0 -6px; border: 1.3px solid var(--color-accent); background: none; opacity: 1; }
+.xh .xy { background: var(--color-bp); opacity: 1; font-style: normal; font-size: 11px; font-variant-numeric: tabular-nums; padding: 0 var(--space-2xs); color: var(--color-bp-line); white-space: nowrap; }
+@media (pointer: fine) {
+  .sheet.cad { cursor: none; }
+  .sheet.cad a, .sheet.cad button { cursor: pointer; }
+  .sheet.cad.on .xh { opacity: 1; }
+}
 
-    a { color: var(--green); }
-    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
-
-    .skip-link {
-      position: absolute; left: -9999px; top: 0;
-      background: var(--green-deep); color: var(--paper);
-      padding: 8px 14px; z-index: 100;
-    }
-    .skip-link:focus { left: 12px; top: 12px; }
-
-    .container { max-width: 880px; margin: 0 auto; padding: 0 2rem; }
-    .prose { max-width: 64ch; }
-
-    /* ---------- Nav ---------- */
-    .site-nav {
-      position: sticky; top: 0; z-index: 50;
-      background: color-mix(in srgb, var(--paper) 92%, transparent);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav-inner {
-      max-width: 1040px; margin: 0 auto; padding: 0 2rem;
-      display: flex; align-items: center; gap: 1.5rem; height: 56px;
-    }
-    .nav-name {
-      font-family: var(--display); font-weight: 700; font-size: 20px;
-      color: var(--ink); text-decoration: none; white-space: nowrap;
-    }
-    .nav-links {
-      list-style: none; display: flex; gap: 1.25rem; margin-left: auto;
-      overflow-x: auto; scrollbar-width: none;
-    }
-    .nav-links::-webkit-scrollbar { display: none; }
-    .nav-links a {
-      font-size: 14px; font-weight: 500; color: var(--muted);
-      text-decoration: none; white-space: nowrap;
-      padding: 16px 0 14px; border-bottom: 2px solid transparent;
-      display: inline-block;
-    }
-    .nav-links a:hover { color: var(--ink); }
-    .nav-links a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--green); }
-
-    .theme-toggle {
-      flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%;
-      border: 1px solid var(--line); background: var(--surface); color: var(--ink);
-      display: grid; place-items: center; cursor: pointer;
-    }
-    .theme-toggle svg { width: 18px; height: 18px; }
-    .theme-toggle .icon-sun { display: none; }
-    [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
-    [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
-
-    /* ---------- Sections ---------- */
-    section { padding: 4.5rem 0; scroll-margin-top: 56px; border-bottom: 1px solid var(--line); }
-    h2 {
-      font-family: var(--display); font-weight: 700; font-size: 38px;
-      line-height: 1.05; color: var(--ink); margin-bottom: 1.5rem;
-    }
-    .section-lead { color: var(--muted); margin-bottom: 1.75rem; }
-
-    .js .reveal { opacity: 0; transform: translateY(10px); transition: opacity .6s ease, transform .6s ease; }
-    .js .reveal.is-visible { opacity: 1; transform: none; }
-    @media (prefers-reduced-motion: reduce) {
-      .js .reveal { opacity: 1; transform: none; transition: none; }
-    }
-
-    /* ---------- Hero ---------- */
-    #hero { padding: 4rem 0 3.5rem; }
-    .hero-top { display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: center; }
-    .headshot {
-      width: 156px; height: 156px; border-radius: 50%; object-fit: cover;
-      border: 4px solid var(--surface); box-shadow: 0 0 0 2px var(--green);
-    }
-    h1 {
-      font-family: var(--display); font-weight: 700;
-      font-size: clamp(58px, 9vw, 88px); line-height: .92; letter-spacing: -1px;
-    }
-    .hero-role { font-family: var(--display); font-size: 24px; font-weight: 500; color: var(--muted); margin-top: .35rem; }
-
-    .hero-bio { margin-top: 2rem; color: var(--muted); font-size: 17px; }
-    .looking {
-      margin-top: 1.25rem; padding: 14px 18px; border-radius: 10px;
-      background: var(--green-tint); border-left: 4px solid var(--green);
-    }
-    .looking h2 { font-family: var(--body); font-size: 14px; font-weight: 600; margin: 0 0 2px; color: var(--green-deep); }
-    .looking p { font-size: 15px; color: var(--ink); }
-
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.5rem; }
-    .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-family: var(--body); font-size: 15px; font-weight: 600;
-      padding: 10px 18px; border-radius: 8px; text-decoration: none;
-      border: 1.5px solid var(--green); cursor: pointer;
-    }
-    .btn svg { width: 16px; height: 16px; }
-    .btn-primary { background: var(--green); color: #fff; }
-    [data-theme="dark"] .btn-primary { color: #0F1613; }
-    .btn-primary:hover { background: var(--green-deep); border-color: var(--green-deep); }
-    [data-theme="dark"] .btn-primary:hover { color: #0F1613; }
-    .btn-secondary { background: transparent; color: var(--green); }
-    .btn-secondary:hover { background: var(--green-tint); }
-
-    .stats {
-      list-style: none; margin-top: 2.75rem;
-      display: grid; grid-template-columns: repeat(4, 1fr);
-      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-    }
-    .stats li { padding: 1rem 1rem 1.1rem 0; }
-    .stats li + li { padding-left: 1.25rem; border-left: 1px solid var(--line); }
-    .stat-num { font-family: var(--display); font-weight: 700; font-size: 52px; line-height: 1; color: var(--green); font-variant-numeric: tabular-nums; }
-    .stat-label { font-size: 14px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
-
-    /* ---------- Education / Experience timeline ---------- */
-    .timeline { border-left: 2px solid var(--line); padding-left: 1.5rem; }
-    .tl-entry { position: relative; padding-bottom: 2.25rem; }
-    .tl-entry:last-child { padding-bottom: 0; }
-    .tl-entry::before {
-      content: ''; position: absolute; left: calc(-1.5rem - 7px); top: 6px;
-      width: 12px; height: 12px; border-radius: 50%;
-      background: var(--paper); border: 2px solid var(--green);
-    }
-    .tl-date { font-size: 14px; color: var(--muted); }
-    .tl-title { font-family: var(--display); font-size: 26px; font-weight: 600; line-height: 1.15; margin-top: 2px; }
-    .tl-org { font-weight: 500; color: var(--green); margin-bottom: .5rem; }
-    .tl-entry p.tl-body { color: var(--muted); margin-bottom: .5rem; }
-    .tl-entry ul { padding-left: 1.1rem; color: var(--muted); }
-    .tl-entry li { margin-bottom: .3rem; }
-
-    /* ---------- Selected work ---------- */
-    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1.25rem; }
-    .filter-btn {
-      font-family: var(--body); font-size: 14px; font-weight: 500;
-      padding: 7px 14px; border-radius: 99px; cursor: pointer;
-      border: 1px solid var(--line); background: var(--surface); color: var(--muted);
-    }
-    .filter-btn:hover { color: var(--ink); border-color: var(--green); }
-    .filter-btn[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
-    [data-theme="dark"] .filter-btn[aria-pressed="true"] { color: #0F1613; }
-
-    .case {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
-      padding: 22px 24px; margin-bottom: 12px;
-    }
-    .case[hidden] { display: none; }
-    .case-head { display: flex; gap: 20px; align-items: flex-start; }
-    .case-intro { flex: 1; min-width: 0; }
-    .case-course { font-size: 13px; font-weight: 600; color: var(--green); }
-    .case h3 { font-family: var(--display); font-size: 25px; font-weight: 600; line-height: 1.15; margin: 2px 0 6px; }
-    .case-summary { color: var(--muted); }
-    .case-thumb {
-      width: 132px; height: 88px; object-fit: cover; object-position: top left;
-      border-radius: 8px; border: 1px solid var(--line); flex-shrink: 0; background: #fff;
-    }
-    .case-toggle {
-      margin-top: 14px; font-family: var(--body); font-size: 14px; font-weight: 600;
-      color: var(--green); background: none; border: none; cursor: pointer; padding: 4px 0;
-      display: inline-flex; align-items: center; gap: 6px;
-    }
-    .case-toggle::after {
-      content: ''; width: 8px; height: 8px; margin-top: -3px;
-      border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
-      transform: rotate(45deg); transition: transform .2s ease;
-    }
-    .case-toggle[aria-expanded="true"]::after { transform: rotate(-135deg); margin-top: 3px; }
-    .case-body { overflow: hidden; }
-    .case-body-inner { padding-top: 10px; }
-    .case-body h4 { font-size: 14px; font-weight: 600; color: var(--ink); margin: 1rem 0 .2rem; }
-    .case-body p { color: var(--muted); max-width: 68ch; }
-    .case-figure { margin: 6px 0 4px; }
-    .case-figure img {
-      width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); background: #fff; display: block;
-    }
-    .case-figure figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; font-style: italic; }
-    .case-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1.1rem; }
-    .case-tags li {
-      font-size: 13px; padding: 3px 10px; border-radius: 99px;
-      background: var(--green-tint); color: var(--green-deep);
-    }
-
-    /* ---------- Roadmap (the race track) ---------- */
-    .track {
-      list-style: none; position: relative;
-      display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
-      padding-top: 34px; margin-bottom: 2.5rem;
-    }
-    .track::before {
-      content: ''; position: absolute; left: 8px; right: 8px; top: 12px; height: 4px;
-      background: repeating-linear-gradient(90deg, var(--line) 0 14px, transparent 14px 22px);
-    }
-    .track::after {
-      content: ''; position: absolute; left: 8px; top: 12px; height: 4px;
-      width: var(--progress, 30%); background: var(--green); border-radius: 2px;
-    }
-    .stop { position: relative; }
-    .stop-marker {
-      position: absolute; top: -32px; left: 0; z-index: 1;
-      width: 24px; height: 24px; border-radius: 50%;
-      background: var(--paper); border: 3px solid var(--line);
-    }
-    .stop-done .stop-marker { background: var(--green); border-color: var(--green); }
-    .stop-done .stop-marker::after {
-      content: ''; position: absolute; left: 6px; top: 2px; width: 6px; height: 11px;
-      border-right: 2.5px solid #fff; border-bottom: 2.5px solid #fff; transform: rotate(45deg);
-    }
-    [data-theme="dark"] .stop-done .stop-marker::after { border-color: #0F1613; }
-    .stop-now .stop-marker { border-color: var(--yellow); background: var(--paper); box-shadow: inset 0 0 0 4px var(--paper), inset 0 0 0 12px var(--yellow); }
-    .stop-next .stop-marker { border-color: var(--green); }
-    .stop-goal .stop-marker {
-      border-radius: 4px; border: 2px solid var(--ink);
-      background: repeating-conic-gradient(var(--ink) 0 25%, var(--surface) 0 50%) 0 0 / 10px 10px;
-    }
-    .stop-status { font-size: 12px; font-weight: 600; color: var(--muted); }
-    .stop-done .stop-status { color: var(--green); }
-    .stop-now .stop-status { color: var(--yellow-ink); }
-    .stop-name { font-family: var(--display); font-size: 20px; font-weight: 600; line-height: 1.1; margin: 2px 0 4px; }
-    .stop-detail { font-size: 13px; color: var(--muted); line-height: 1.4; }
-
-    .also h3 { font-size: 15px; font-weight: 600; margin-bottom: .6rem; }
-    .also ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px; }
-    .also li {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
-      padding: 12px 14px; font-weight: 500; font-size: 15px;
-    }
-    .also li span { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
-
-    /* ---------- Volunteer (motorsports) ---------- */
-    .race-card {
-      position: relative; background: var(--surface); border: 1px solid var(--line);
-      border-radius: 12px; padding: 26px 24px 22px; margin-bottom: 12px; overflow: hidden;
-    }
-    .race-card::before {
-      content: ''; position: absolute; left: 0; right: 0; top: 0; height: 8px;
-      background: repeating-conic-gradient(var(--ink) 0 25%, var(--surface) 0 50%) 0 0 / 8px 8px;
-      opacity: .85;
-    }
-    .race-card h3 { font-family: var(--display); font-size: 24px; font-weight: 600; margin-bottom: 4px; }
-    .race-card p { color: var(--muted); }
-
-    /* ---------- Skills ---------- */
-    .skill-groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem 2rem; }
-    .skill-group h3 { font-family: var(--display); font-size: 22px; font-weight: 600; margin-bottom: .6rem; }
-    .skill-group ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
-    .skill-group li {
-      font-size: 14px; padding: 5px 12px; border-radius: 99px;
-      border: 1px solid var(--line); background: var(--surface);
-    }
-
-    /* ---------- Contact ---------- */
-    #contact { border-bottom: none; }
-    .contact-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.25rem; }
-
-    footer { text-align: center; padding: 2rem; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
-
-    .to-top {
-      position: fixed; right: 20px; bottom: 20px; z-index: 40;
-      width: 44px; height: 44px; border-radius: 50%;
-      background: var(--green); color: #fff; border: none; cursor: pointer;
-      display: grid; place-items: center;
-      opacity: 0; pointer-events: none; transform: translateY(8px);
-      transition: opacity .2s ease, transform .2s ease;
-    }
-    [data-theme="dark"] .to-top { color: #0F1613; }
-    .to-top.show { opacity: 1; pointer-events: auto; transform: none; }
-    .to-top svg { width: 20px; height: 20px; }
-
-    /* ---------- Small screens ---------- */
-    @media (max-width: 760px) {
-      .track { grid-template-columns: 1fr; gap: 18px; padding-top: 0; padding-left: 40px; }
-      .track::before {
-        left: 10px; right: auto; top: 6px; bottom: 6px; width: 4px; height: auto;
-        background: repeating-linear-gradient(180deg, var(--line) 0 14px, transparent 14px 22px);
-      }
-      .track::after { left: 10px; top: 6px; width: 4px; height: var(--progress-v, 30%); }
-      .stop-marker { top: 0; left: -40px; }
-      .skill-groups { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 600px) {
-      .container, .nav-inner { padding: 0 1.25rem; }
-      .nav-name { display: none; }
-      .nav-links {
-        margin-left: 0;
-        -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
-        mask-image: linear-gradient(to right, #000 85%, transparent);
-        padding-right: 1.5rem;
-      }
-      section { padding: 3.25rem 0; }
-      .hero-top { grid-template-columns: 1fr; gap: 1.25rem; }
-      .headshot { width: 112px; height: 112px; }
-      .stats { grid-template-columns: 1fr 1fr; }
-      .stats li:nth-child(3) { padding-left: 0; border-left: none; border-top: 1px solid var(--line); }
-      .stats li:nth-child(4) { border-top: 1px solid var(--line); }
-      .stat-num { font-size: 44px; }
-      .case { padding: 18px 16px; }
-      .case-thumb { width: 84px; height: 64px; }
-    }
+/* sections */
+.sec { padding-block: var(--section-gap) 0; scroll-margin-top: calc(var(--space-md) - var(--section-gap)); }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-md); padding-bottom: var(--space-md); border-bottom: 1.5px solid var(--color-ink); margin-bottom: var(--space-xl); }
+.sec h2 { font-size: var(--text-section); }
+.sheet-no { font-size: var(--text-sm); color: var(--color-muted); }
+.split { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns) var(--space-2xl); }
+.split > div:first-child .intro { color: var(--color-muted); max-width: 34ch; }
+@media (max-width: 52rem) { .split { grid-template-columns: minmax(0, 1fr); } }
   </style>
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="site-nav" aria-label="Main">
-    <div class="nav-inner">
-      <a class="nav-name" href="#hero">Molly Owens</a>
-      <ul class="nav-links">
-        <li><a href="#education">Education</a></li>
-        <li><a href="#work">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#volunteer">Volunteer</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button type="button" class="theme-toggle" aria-label="Switch to dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
-      </button>
-    </div>
-  </nav>
+<nav class="nav" aria-label="Main">
+  <div class="container">
+    <a class="nav-name" href="#top">Molly Owens</a>
+    <ul class="nav-links">
+      <li><a href="#education">Education</a></li>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#volunteer">Racetrack</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button type="button" class="toggle" id="theme" aria-label="Switch to dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+  </div>
+</nav>
 
-  <main id="main">
+<main id="main">
 
-    <section id="hero">
-      <div class="container">
-        <div class="hero-top">
-          <img class="headshot" src="img/molly-headshot.jpg" width="400" height="400" alt="Molly Owens smiling, wearing clear-framed glasses" />
-          <div>
-            <h1>Molly Owens</h1>
-            <p class="hero-role">Environmental health and safety, Clayton, NC</p>
-          </div>
-        </div>
-        <div class="prose">
-          <p class="hero-bio">EHS and compliance professional with hands-on experience in DOT coordination, industrial safety, and emergency response. I'm finishing a B.S. in Environmental Health and Safety at UMGC (Spring 2027, Dean's List), and I put safety into practice at the racetrack as an SCCA volunteer.</p>
-          <div class="looking">
-            <h2>What I'm looking for</h2>
-            <p>EHS, safety, and compliance roles in manufacturing, pharmaceutical, and industrial settings, in the Raleigh-Durham area and beyond.</p>
-          </div>
-          <div class="hero-actions">
+<style>
+.hero { padding-block: var(--space-xl) 0; }
+.hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: center; }
+.hero h1 { font-size: var(--text-display); font-weight: 700; font-stretch: 118%; letter-spacing: -0.02em; color: var(--color-bp-line); }
+.hero .lead { margin-top: var(--space-lg); font-size: clamp(1.25rem, 0.8vw + 1rem, 1.625rem); line-height: 1.3; max-width: 26ch; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.detail { position: relative; border: 1px dashed color-mix(in oklab, var(--color-bp-line) 50%, transparent); border-radius: var(--radius); padding: var(--space-xs); margin: 0; }
+.detail-label { position: absolute; top: -11px; left: var(--space-md); z-index: 1; background: var(--color-bp); padding: 0 var(--space-xs); font-size: var(--text-xs); color: var(--color-bp-muted); }
+.hl-stage { --hairline-plate: var(--color-bp); --hairline-hi: var(--color-accent); --hairline-edge: var(--color-bp-line); --hairline-mid: color-mix(in oklab, var(--color-bp-line) 75%, transparent); --hairline-lo: color-mix(in oklab, var(--color-bp-line) 45%, transparent); --hairline-stroke: 1.2; }
+.hero .title-block { grid-template-columns: auto minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1.2fr) auto; }
+.title-block .face { padding: var(--space-sm); }
+.title-block .face img { width: 76px; height: 76px; object-fit: cover; border-radius: var(--radius); border: var(--rule-hair) solid var(--color-bp-line); }
+@media (max-width: 64rem) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .detail { max-width: 420px; }
+  .hero .title-block { grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr); }
+  .title-block > * { border-top: var(--rule-hair) solid var(--color-bp-rule); }
+  .title-block .face { grid-row: span 2; }
+}
+@media (max-width: 40rem) {
+  .sheet { padding: var(--space-lg) var(--space-lg) 0; }
+  .title-block { margin-inline: calc(-1 * var(--space-lg)); }
+  .hero .title-block { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .title-block .face { grid-row: auto; grid-column: span 2; }
+  .zones-y { display: none; }
+}
+</style>
+<header class="hero" id="top">
+  <div class="container">
+    <div class="sheet on-bp" id="sheet">
+      <div class="xh" aria-hidden="true"><i class="h"></i><i class="v"></i><i class="box"></i><i class="xy"></i></div>
+      <div class="zones-x" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+      <div class="zones-y" aria-hidden="true"><span>A</span><span>B</span><span>C</span></div>
+      <div class="hero-grid">
+        <div>
+          <h1>Molly Owens</h1>
+          <p class="lead">EHS and compliance, from the steel plant floor to the racetrack.</p>
+          <div class="actions">
             <a class="btn btn-primary" href="Molly-Owens-Resume.pdf" download>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-              Download my resume (PDF)
+              Download my resume
             </a>
-            <a class="btn btn-secondary" href="mailto:ncsumbo@gmail.com">Email me</a>
+            <a class="btn btn-ghost" href="mailto:ncsumbo@gmail.com">Email me</a>
           </div>
         </div>
-        <ul class="stats" aria-label="At a glance">
-          <li><p class="stat-num"><span data-count="5">5</span>+</p><p class="stat-label">years in steel and automotive manufacturing</p></li>
-          <li><p class="stat-num"><span data-count="3">3</span></p><p class="stat-label">facilities supported on safety at Nucor</p></li>
-          <li><p class="stat-num"><span data-count="10">10</span></p><p class="stat-label">EHS projects you can read below</p></li>
-          <li><p class="stat-num"><span data-count="2">2</span></p><p class="stat-label">OSHA-30 cards, General Industry and Construction</p></li>
-        </ul>
+        <figure class="detail">
+          <span class="detail-label">Detail A, flag marshal post</span>
+          <div class="hl-stage" id="hl-stage"></div>
+        </figure>
       </div>
-    </section>
+      <div class="title-block">
+        <div class="face"><img src="img/molly-headshot.jpg" width="400" height="400" alt="Molly Owens smiling, wearing clear-framed glasses"></div>
+        <div><p class="k">Drawn by</p><p class="v">Molly Owens, Clayton, NC</p></div>
+        <div><p class="k">Field time</p><p class="v">5+ years in steel and automotive manufacturing</p></div>
+        <div><p class="k">Looking for</p><p class="v">EHS, safety and compliance roles in manufacturing, pharmaceutical and industrial settings, in the Raleigh-Durham area and beyond</p></div>
+        <div><p class="k">Education</p><p class="v">B.S. EHS, UMGC, Spring 2027, Dean’s List</p></div>
+        <div class="rev"><p class="k">Rev.</p><p class="v">Dec 2026</p></div>
+      </div>
+    </div>
+  </div>
+</header>
 
-    <section id="education" class="reveal">
-      <div class="container">
-        <h2>Education</h2>
-        <div class="timeline">
+<style>
+.timeline { display: grid; }
+.tl-entry { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: var(--space-xs) var(--space-lg); padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.tl-entry:first-child { padding-top: 0; }
+.tl-entry:last-child { border-bottom: 0; }
+.tl-entry > * { grid-column: 2; }
+.tl-date { grid-column: 1; grid-row: 1 / span 9; font-size: var(--text-sm); color: var(--color-muted); padding-top: var(--space-2xs); }
+.tl-title { font-family: var(--font-display); font-stretch: 112%; font-weight: 650; font-size: 1.5rem; line-height: 1.15; }
+.tl-org { font-weight: 500; margin-top: var(--space-2xs); }
+.tl-body { margin-top: var(--space-sm); color: var(--color-muted); }
+.tl-entry ul { margin-top: var(--space-sm); list-style: none; display: grid; gap: var(--space-xs); color: var(--color-muted); }
+.tl-entry li { position: relative; padding-left: var(--space-lg); max-width: 72ch; }
+.tl-entry li::before { content: ""; position: absolute; left: 0; top: .7em; width: 12px; border-top: 1.5px solid var(--color-ink); }
+@media (max-width: 40rem) { .tl-entry { grid-template-columns: minmax(0, 1fr); } .tl-entry > *, .tl-date { grid-column: 1; grid-row: auto; } }
+</style>
+<section class="sec" id="education" aria-labelledby="education-h">
+  <div class="container">
+    <div class="sec-head"><h2 id="education-h">Education</h2><p class="sheet-no">Sheet 1 of 7</p></div>
+    <div class="timeline">
           <div class="tl-entry">
             <p class="tl-date">2023 to Spring 2027 (expected)</p>
             <p class="tl-title">B.S. in Environmental Health and Safety</p>
             <p class="tl-org">University of Maryland Global Campus (UMGC)</p>
-            <p class="tl-body">Dean's List, Spring 2026 and Summer 2026. Coursework includes:</p>
+            <p class="tl-body">Dean’s List, Spring 2026 and Summer 2026. Coursework includes:</p>
             <ul>
               <li>ENHS 300, Environmental Systems: life cycle analysis and pollutant assessment across land, water, air, and living systems</li>
               <li>Environmental Chemistry: chemical behavior, TCE, pH, and international environmental protocols</li>
@@ -461,25 +301,57 @@
             <p class="tl-org">Wake Technical Community College</p>
           </div>
         </div>
-      </div>
-    </section>
+  </div>
+</section>
 
-    <section id="work" class="reveal">
-      <div class="container">
-        <h2>Selected work</h2>
-        <p class="section-lead prose">These projects come from my UMGC coursework. They use hypothetical scenarios or public records, such as EPA site files and federal investigation reports, so no real client or employer information is involved. The methods and regulations in them are real. Open any project to read the full write-up.</p>
-        <div class="filters" role="group" aria-label="Show projects by topic">
+<style>
+.work-top { display: grid; gap: var(--space-lg); margin-bottom: var(--space-xl); }
+.work-top .intro { color: var(--color-muted); max-width: 62ch; }
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.filter-btn { font: inherit; font-size: var(--text-sm); font-weight: 500; padding: var(--space-xs) var(--space-md); min-height: 40px; background: transparent; color: var(--color-ink); border: 1.5px solid var(--color-ink); border-radius: var(--radius); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out); }
+.filter-btn:hover { background: var(--color-paper-2); }
+.filter-btn[aria-pressed="true"] { background: var(--color-ink); color: var(--color-paper); }
+.cases { border-top: 1.5px solid var(--color-ink); }
+.case { padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); scroll-margin-top: 72px; }
+.case[hidden] { display: none; }
+.case-head { display: grid; grid-template-columns: minmax(0, 1fr) 176px; gap: var(--space-lg); align-items: start; }
+.case-intro { min-width: 0; }
+.case-course { font-size: var(--text-sm); color: var(--color-muted); }
+.case h3 { font-size: clamp(1.375rem, 1vw + 1rem, 1.75rem); line-height: 1.1; margin: var(--space-2xs) 0 var(--space-xs); }
+.case-summary { max-width: 62ch; }
+.case-thumb { width: 176px; height: 112px; object-fit: cover; object-position: top left; border-radius: var(--radius); border: var(--rule-hair) solid var(--color-rule); background: var(--color-white); }
+.case-toggle { margin-top: var(--space-md); font: inherit; font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); background: none; border: 0; border-bottom: 1.5px solid var(--color-accent); cursor: pointer; padding: var(--space-2xs) 0; display: inline-flex; align-items: center; gap: var(--space-xs); }
+.case-toggle::after { content: ""; width: 7px; height: 7px; margin-top: -3px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform var(--dur-short) var(--ease-out); }
+.case-toggle[aria-expanded="true"]::after { transform: rotate(-135deg); margin-top: 3px; }
+.case-body { overflow: hidden; }
+.case-body-inner { padding-top: var(--space-md); max-width: 72ch; }
+.case-body h4 { font-family: var(--font-body); font-stretch: 100%; font-size: var(--text-md); font-weight: 600; letter-spacing: 0; margin: var(--space-lg) 0 var(--space-2xs); }
+.case-body p { color: var(--color-muted); }
+.case-figure { margin: var(--space-xs) 0; }
+.case-figure img { width: 100%; height: auto; border-radius: var(--radius); border: var(--rule-hair) solid var(--color-rule); background: var(--color-white); }
+.case-figure figcaption { font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-xs); }
+.case-tags { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-top: var(--space-lg); }
+.case-tags li { font-size: var(--text-xs); padding: var(--space-2xs) var(--space-xs); border: var(--rule-hair) solid var(--color-rule); border-radius: 2px; }
+@media (max-width: 40rem) { .case-head { grid-template-columns: minmax(0, 1fr) 88px; gap: var(--space-md); } .case-thumb { width: 88px; height: 64px; } }
+</style>
+<section class="sec" id="work" aria-labelledby="work-h">
+  <div class="container">
+    <div class="sec-head"><h2 id="work-h">Selected work</h2><p class="sheet-no">Sheet 2 of 7</p></div>
+    <div class="work-top">
+      <p class="intro">These projects come from my UMGC coursework. They use hypothetical scenarios or public records, such as EPA site files and federal investigation reports, so no real client or employer information is involved. The methods and regulations in them are real. Open any project to read the full write-up.</p>
+      <div class="filters" role="group" aria-label="Show projects by topic">
           <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
           <button type="button" class="filter-btn" data-filter="environmental" aria-pressed="false">Environmental</button>
           <button type="button" class="filter-btn" data-filter="hygiene" aria-pressed="false">Hygiene and ergonomics</button>
           <button type="button" class="filter-btn" data-filter="fire" aria-pressed="false">Fire and emergency</button>
           <button type="button" class="filter-btn" data-filter="risk" aria-pressed="false">Risk</button>
         </div>
-        <div class="cases">
-        <article class="case" data-topic="hygiene">
+    </div>
+    <div class="cases">
+<article class="case" id="toluene-exposure-on-a-turbine" data-topic="hygiene">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">ENHS 335 &middot; Occupational Health and Industrial Hygiene</p>
+              <p class="case-course">ENHS 335, Occupational Health and Industrial Hygiene</p>
               <h3>Toluene Exposure on a Turbine Plant Paint Line</h3>
               <p class="case-summary">Air sampling plan and respirator training for painters working with toluene.</p>
             </div>
@@ -495,17 +367,17 @@
               <h4>The scenario</h4>
               <p>A hypothetical wind and solar turbine generator plant in Charleston, SC, where painters spray toluene-based primer and topcoat on steel tower sections, including inside the towers.</p>
               <h4>What I did</h4>
-              <p>Built a compliance air sampling plan for the coating and finishing workers (painters, paint mixers, and booth filter changers). Toluene has very different limits from OSHA, NIOSH, ACGIH, and Cal/OSHA, so I compared them and went with the most protective: full-shift results against the 20 ppm ACGIH limit and short-term results against the 150 ppm NIOSH STEL. I picked the sampling methods and flagged painting inside tower sections as the likely worst-case task. Then I built a 3 to 4 minute pre-shift training on toluene's early warning signs (headache, dizziness, confusion) that ends with every worker doing a seal check on their own respirator.</p>
+              <p>Built a compliance air sampling plan for the coating and finishing workers (painters, paint mixers, and booth filter changers). Toluene has very different limits from OSHA, NIOSH, ACGIH, and Cal/OSHA, so I compared them and went with the most protective: full-shift results against the 20 ppm ACGIH limit and short-term results against the 150 ppm NIOSH STEL. I picked the sampling methods and flagged painting inside tower sections as the likely worst-case task. Then I built a 3 to 4 minute pre-shift training on toluene’s early warning signs (headache, dizziness, confusion) that ends with every worker doing a seal check on their own respirator.</p>
               <h4>What I took from it</h4>
-              <p>Having PPE doesn't mean people use it correctly. That came up in a NIOSH study of a similar plant, so my training has workers practice, not just listen. I also drew on my own experience: at Aisin, sprayed parts went inside a sealed box, and at Nucor, pre-shift talks were the most effective way to reach a crew.</p>
+              <p>Having PPE doesn’t mean people use it correctly. That came up in a NIOSH study of a similar plant, so my training has workers practice, not just listen. I also drew on my own experience: at Aisin, sprayed parts went inside a sealed box, and at Nucor, pre-shift talks were the most effective way to reach a crew.</p>
               <ul class="case-tags" aria-label="Skills used"><li>Industrial hygiene</li><li>Air sampling</li><li>Exposure limits</li><li>Safety training</li></ul>
             </div>
           </div>
         </article>
-        <article class="case" data-topic="fire">
+<article class="case" id="fire-and-life-safety-program" data-topic="fire">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">ENHS 325 &middot; Fire Prevention and Protection</p>
+              <p class="case-course">ENHS 325, Fire Prevention and Protection</p>
               <h3>Fire and Life Safety Program for a Warehouse Adding a Gasoline Tank</h3>
               <p class="case-summary">A fire and life safety program for a new 500-gallon gasoline tank, plus a fuel island audit.</p>
             </div>
@@ -515,19 +387,19 @@
           <div class="case-body" id="case-body-1" hidden>
             <div class="case-body-inner">
               <h4>The scenario</h4>
-              <p>A hypothetical 48,000 square foot building supply warehouse in Clayton, NC, with 55 employees, adding a 500-gallon aboveground gasoline tank. Earlier in the course, I audited a fleet company's fuel island and warehouse.</p>
+              <p>A hypothetical 48,000 square foot building supply warehouse in Clayton, NC, with 55 employees, adding a 500-gallon aboveground gasoline tank. Earlier in the course, I audited a fleet company’s fuel island and warehouse.</p>
               <h4>What I did</h4>
               <p>Wrote the fire and life safety program under NFPA 30 and OSHA 29 CFR 1910.106: tank safeguards, bonding and grounding, hot work permits, inspections, training, and an Emergency Action Plan with assigned roles and evacuation wardens. In the audit, I documented 17 compliant items and 6 potential problems, each with a fix. The top problem was a fuel delivery where the hose was hooked up before the bonding cable. Others included pallets blocking an exit path and a gas detector that took about 60 seconds to alarm.</p>
               <h4>What I took from it</h4>
-              <p>Small steps done out of order cause big problems. Bond first, then connect the hose. I recommended a two-person sign-off so that step can't get skipped.</p>
+              <p>Small steps done out of order cause big problems. Bond first, then connect the hose. I recommended a two-person sign-off so that step can’t get skipped.</p>
               <ul class="case-tags" aria-label="Skills used"><li>Fire prevention</li><li>NFPA 30</li><li>Flammable liquids</li><li>Emergency action planning</li></ul>
             </div>
           </div>
         </article>
-        <article class="case" data-topic="environmental">
+<article class="case" id="environmental-management-at-a-waste" data-topic="environmental">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">ENHS 405 &middot; Pollution Prevention Strategies</p>
+              <p class="case-course">ENHS 405, Pollution Prevention Strategies</p>
               <h3>Environmental Management at a Waste Transfer Facility</h3>
               <p class="case-summary">An ISO 14001 audit, a road salt life cycle assessment, and a stormwater plan for one facility.</p>
             </div>
@@ -539,17 +411,17 @@
               <h4>The scenario</h4>
               <p>A hypothetical city waste transfer and recovery facility run by a private operator, used as the same site all term.</p>
               <h4>What I did</h4>
-              <p>Audited the facility's environmental management system against ISO 14001:2026 and found major gaps: missing procedures, no action plans, and no proof that compliance checks, audits, or management reviews happened. I also caught a policy that still named another company and a federal regulation listed as applying when it doesn't. Then I did a life cycle assessment of the rock salt used for deicing, and wrote an industrial stormwater pollution prevention plan (SWPPP) with a marked-up site map, pollutant sources, a team with assigned duties, and controls.</p>
+              <p>Audited the facility’s environmental management system against ISO 14001:2026 and found major gaps: missing procedures, no action plans, and no proof that compliance checks, audits, or management reviews happened. I also caught a policy that still named another company and a federal regulation listed as applying when it doesn’t. Then I did a life cycle assessment of the rock salt used for deicing, and wrote an industrial stormwater pollution prevention plan (SWPPP) with a marked-up site map, pollutant sources, a team with assigned duties, and controls.</p>
               <h4>What I took from it</h4>
-              <p>Once chloride gets into water, there's no practical way to take it back out. So the biggest wins come from the stages the facility controls directly: covering the salt pile, training the crew on smart salting, and sweeping up and reusing leftover salt. I also learned to make controls measurable, like a salt-use log the EMS can track.</p>
+              <p>Once chloride gets into water, there’s no practical way to take it back out. So the biggest wins come from the stages the facility controls directly: covering the salt pile, training the crew on smart salting, and sweeping up and reusing leftover salt. I also learned to make controls measurable, like a salt-use log the EMS can track.</p>
               <ul class="case-tags" aria-label="Skills used"><li>ISO 14001 auditing</li><li>Life cycle assessment</li><li>Stormwater (SWPPP)</li><li>Pollution prevention</li></ul>
             </div>
           </div>
         </article>
-        <article class="case" data-topic="risk">
+<article class="case" id="human-health-risk-assessment-portable" data-topic="risk">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">ENHS 315 &middot; Risk Assessment in Environmental Health and Safety</p>
+              <p class="case-course">ENHS 315, Risk Assessment in Environmental Health and Safety</p>
               <h3>Human Health Risk Assessment: Portable Butane Stove</h3>
               <p class="case-summary">Carbon monoxide came out as the top risk, and the main controls return about $6.70 per dollar spent.</p>
             </div>
@@ -561,17 +433,17 @@
               <h4>The scenario</h4>
               <p>A family cooking on a Camp Chef butane stove at a campsite. These stoves are easy to use, so many people never read the label or the manual.</p>
               <h4>What I did</h4>
-              <p>Followed the EPA's risk assessment process from start to finish: planning and scoping, hazard identification from the safety data sheet, dose-response, exposure assessment, and risk characterization. I used eight risk analysis methods, including a what-if analysis, and ranked six hazards by severity and likelihood. The top risk was carbon monoxide poisoning if the stove gets moved into a camper or tent on a rainy night (High). Flash fire from leaked gas came next (Moderate).</p>
+              <p>Followed the EPA’s risk assessment process from start to finish: planning and scoping, hazard identification from the safety data sheet, dose-response, exposure assessment, and risk characterization. I used eight risk analysis methods, including a what-if analysis, and ranked six hazards by severity and likelihood. The top risk was carbon monoxide poisoning if the stove gets moved into a camper or tent on a rainy night (High). Flash fire from leaked gas came next (Moderate).</p>
               <h4>What I took from it</h4>
-              <p>Most of the fix comes down to where and when the stove gets used, not buying more gear. A no-cook plan for rainy nights, a CO alarm as backup, and the manual's leak-check rules bring every hazard down to Low or Moderate, and the main CO controls save about $6.70 for every dollar they cost. I also learned to label controls honestly. Cooking outside lowers exposure but doesn't remove the hazard, so it counts as an administrative control, not elimination.</p>
+              <p>Most of the fix comes down to where and when the stove gets used, not buying more gear. A no-cook plan for rainy nights, a CO alarm as backup, and the manual’s leak-check rules bring every hazard down to Low or Moderate, and the main CO controls save about $6.70 for every dollar they cost. I also learned to label controls honestly. Cooking outside lowers exposure but doesn’t remove the hazard, so it counts as an administrative control, not elimination.</p>
               <ul class="case-tags" aria-label="Skills used"><li>Risk assessment</li><li>Hierarchy of controls</li><li>Cost-benefit analysis</li><li>SDS review</li></ul>
             </div>
           </div>
         </article>
-        <article class="case" data-topic="hygiene">
+<article class="case" id="grocery-cashier-ergonomics-from-injury" data-topic="hygiene">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">ENHS 400 &middot; Ergonomics and Human Factors</p>
+              <p class="case-course">ENHS 400, Ergonomics and Human Factors</p>
               <h3>Grocery Cashier Ergonomics: From Injury Data to Training</h3>
               <p class="case-summary">Ten years of injury claims turned into a safer, faster way to scan heavy items.</p>
             </div>
@@ -585,19 +457,19 @@
               <figcaption>My chart of the Washington State claims data. Claims dipped after 2019 while the cost per claim climbed.</figcaption>
             </figure>
               <h4>The scenario</h4>
-              <p>Grocery store cashiers who lift heavy, bulky items like cases of water and big bags of pet food over the scanner, on top of a job that's already very repetitive.</p>
+              <p>Grocery store cashiers who lift heavy, bulky items like cases of water and big bags of pet food over the scanner, on top of a job that’s already very repetitive.</p>
               <h4>What I did</h4>
-              <p>Analyzed 10 years of Washington State workers' compensation data for cashiers. Claims dropped after 2019, but the average cost per claim jumped about 74% and stayed high, and strain-type injuries made up about a third of claims from 2018 to 2022. I also flagged a year that looked duplicated in the data. Next, I broke the heavy-item task into steps with a hierarchical task analysis and recommended controls. Then I designed a short huddle training on scanning heavy items in the cart with a cordless handheld scanner, with supervisors checking for it on the floor about a week later.</p>
+              <p>Analyzed 10 years of Washington State workers’ compensation data for cashiers. Claims dropped after 2019, but the average cost per claim jumped about 74% and stayed high, and strain-type injuries made up about a third of claims from 2018 to 2022. I also flagged a year that looked duplicated in the data. Next, I broke the heavy-item task into steps with a hierarchical task analysis and recommended controls. Then I designed a short huddle training on scanning heavy items in the cart with a cordless handheld scanner, with supervisors checking for it on the floor about a week later.</p>
               <h4>What I took from it</h4>
               <p>The safe method has to be the fast method. If scanning in the cart takes longer than lifting, a rushed cashier will lift. That one idea shaped every control I recommended.</p>
               <ul class="case-tags" aria-label="Skills used"><li>Ergonomics</li><li>Data analysis</li><li>Task analysis</li><li>Training design (ADDIE)</li></ul>
             </div>
           </div>
         </article>
-        <article class="case" data-topic="environmental">
+<article class="case" id="hexavalent-chromium-sampling-plan-release" data-topic="environmental">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">ENHS 340 &middot; Environmental Technology and Control</p>
+              <p class="case-course">ENHS 340, Environmental Technology and Control</p>
               <h3>Hexavalent Chromium: Sampling Plan, Release Report, and Cleanup</h3>
               <p class="case-summary">Sampling plan, CERCLA release report, and cleanup notes for a chromium spill.</p>
             </div>
@@ -616,10 +488,10 @@
             </div>
           </div>
         </article>
-        <article class="case" data-topic="fire">
+<article class="case" id="propane-incident-investigations" data-topic="fire">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">ENHS 320 &middot; Incident Response and Investigation</p>
+              <p class="case-course">ENHS 320, Incident Response and Investigation</p>
               <h3>Propane Incident Investigations</h3>
               <p class="case-summary">Root cause analysis of a farm flash fire and a convenience store explosion.</p>
             </div>
@@ -642,10 +514,10 @@
             </div>
           </div>
         </article>
-        <article class="case" data-topic="fire">
+<article class="case" id="emergency-action-and-business-continuity" data-topic="fire">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">ENHS 320 &middot; Incident Response and Investigation</p>
+              <p class="case-course">ENHS 320, Incident Response and Investigation</p>
               <h3>Emergency Action and Business Continuity Plan</h3>
               <p class="case-summary">An evacuate-first emergency plan for a small store with a propane exchange.</p>
             </div>
@@ -659,15 +531,15 @@
               <h4>What I did</h4>
               <p>Chose an Emergency Action Plan under OSHA 29 CFR 1910.38, since store employees are not trained to stop a propane leak or fight a propane fire. The core rule is evacuate first: employees report, call 911, get everyone out, and account for people. The plan scales through three response levels, from a minor outside leak to a fire or explosion, and ties each part to the OSHA, EPA, and NFPA requirements that apply. I also added business continuity steps, since a small-town store may be the only nearby source of fuel, groceries, and propane.</p>
               <h4>What I took from it</h4>
-              <p>The Ghent investigation turned into planning rules. Vapor built up for about 28 minutes with nobody evacuating, so the plan treats any propane release as an evacuation. Writing it showed me how an investigation's findings become procedures people can actually follow.</p>
+              <p>The Ghent investigation turned into planning rules. Vapor built up for about 28 minutes with nobody evacuating, so the plan treats any propane release as an evacuation. Writing it showed me how an investigation’s findings become procedures people can actually follow.</p>
               <ul class="case-tags" aria-label="Skills used"><li>Emergency planning</li><li>OSHA, EPA &amp; NFPA compliance</li><li>Hazard &amp; risk ranking</li><li>Business continuity</li></ul>
             </div>
           </div>
         </article>
-        <article class="case" data-topic="environmental">
+<article class="case" id="superfund-site-profile-nc-state" data-topic="environmental">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">Chem 297 &middot; Environmental Chemistry</p>
+              <p class="case-course">Chem 297, Environmental Chemistry</p>
               <h3>Superfund Site Profile: NC State University Lot 86, Farm Unit #1</h3>
               <p class="case-summary">Traced an NC State Superfund site from buried lab waste to cleanup.</p>
             </div>
@@ -679,19 +551,19 @@
               <h4>The scenario</h4>
               <p>A real 1.5-acre Superfund site on the NC State campus in Raleigh, where science lab and agricultural research waste was buried in trenches between 1969 and 1980. The EPA added it to the National Priorities List in 1986.</p>
               <h4>What I did</h4>
-              <p>Used EPA site profiles and Five-Year Review records to trace the site from start to finish: what was dumped (solvents, pesticides, heavy metals, acids, PCBs, PAHs, and low-level radioactive material), which media were contaminated (soil and groundwater), and how the cleanup worked. The EPA's 1996 plan treated and capped the soil, which was finished in 1999, and extracted and treated the groundwater, with that system completed in 2006. Land use and groundwater restrictions and a fence remain in place.</p>
+              <p>Used EPA site profiles and Five-Year Review records to trace the site from start to finish: what was dumped (solvents, pesticides, heavy metals, acids, PCBs, PAHs, and low-level radioactive material), which media were contaminated (soil and groundwater), and how the cleanup worked. The EPA’s 1996 plan treated and capped the soil, which was finished in 1999, and extracted and treated the groundwater, with that system completed in 2006. Land use and groundwater restrictions and a fence remain in place.</p>
               <h4>What I took from it</h4>
-              <p>The chemistry explains the site's behavior. Volatile organic compounds like TCE do not bind well to soil, so they travel far in groundwater, while PCBs and PAHs break down slowly and can linger for decades. I also looked at what could have happened without a cleanup, including TCE exposure through drinking water or vapor in buildings, with more than 200,000 people living within five miles. The 2023 review found the site now meets all four Superfund performance measures.</p>
+              <p>The chemistry explains the site’s behavior. Volatile organic compounds like TCE do not bind well to soil, so they travel far in groundwater, while PCBs and PAHs break down slowly and can linger for decades. I also looked at what could have happened without a cleanup, including TCE exposure through drinking water or vapor in buildings, with more than 200,000 people living within five miles. The 2023 review found the site now meets all four Superfund performance measures.</p>
               <ul class="case-tags" aria-label="Skills used"><li>Environmental chemistry</li><li>Contaminant fate and transport</li><li>Remediation review</li><li>EPA record research</li></ul>
             </div>
           </div>
         </article>
-        <article class="case" data-topic="risk">
+<article class="case" id="cybersecurity-risk-report-for-a" data-topic="risk">
           <div class="case-head">
             <div class="case-intro">
-              <p class="case-course">WRTG 393 &middot; Advanced Technical Writing</p>
+              <p class="case-course">WRTG 393, Advanced Technical Writing</p>
               <h3>Cybersecurity Risk Report for a Small Hotel</h3>
-              <p class="case-summary">A plain-language report that turns a hotel's IT gaps into cheap, quick fixes.</p>
+              <p class="case-summary">A plain-language report that turns a hotel’s IT gaps into cheap, quick fixes.</p>
             </div>
             
           </div>
@@ -708,14 +580,14 @@
             </div>
           </div>
         </article>
-        </div>
-      </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section id="experience" class="reveal">
-      <div class="container">
-        <h2>Experience</h2>
-        <div class="timeline">
+<section class="sec" id="experience" aria-labelledby="experience-h">
+  <div class="container">
+    <div class="sec-head"><h2 id="experience-h">Experience</h2><p class="sheet-no">Sheet 3 of 7</p></div>
+    <div class="timeline">
           <div class="tl-entry">
             <p class="tl-date">December 2021 to May 2026</p>
             <p class="tl-title">DOT Job Coordinator and Safety Assistant</p>
@@ -737,86 +609,119 @@
               <li>Used calibrated measuring tools to check part quality, with checks ranging from about 3 minutes to nearly an hour depending on the part</li>
               <li>Brought questionable parts to the engineering group, who decided whether the part was safe to use</li>
               <li>Followed and enforced COVID-19 health precautions on the floor, worked in required PPE, and joined start-of-shift briefings on plant updates and changes</li>
-              <li>Moved from the production line to QA after about six months, then volunteered for Aisin's worldwide employee skills competition, a set of timed stations that included leveling a granite slab, fitting gaskets onto gears, and precision measurement, where I was among the top performers for speed and accuracy</li>
+              <li>Moved from the production line to QA after about six months, then volunteered for Aisin’s worldwide employee skills competition, a set of timed stations that included leveling a granite slab, fitting gaskets onto gears, and precision measurement, where I was among the top performers for speed and accuracy</li>
             </ul>
           </div>
         </div>
-      </div>
-    </section>
+  </div>
+</section>
 
-    <section id="certifications" class="reveal">
-      <div class="container">
-        <h2>Certifications and roadmap</h2>
-        <p class="section-lead prose">Where I am on the way to becoming a Certified Safety Professional.</p>
-        <ol class="track" aria-label="Credential roadmap" style="--progress: 34%; --progress-v: 36%;">
-            <li class="stop stop-done">
-              <span class="stop-marker" aria-hidden="true"></span>
-              <p class="stop-status">Done</p>
-              <p class="stop-name">OSHA 30-Hour General Industry</p>
-              <p class="stop-detail">Earned October 2025</p>
-            </li>
-            <li class="stop stop-done">
-              <span class="stop-marker" aria-hidden="true"></span>
-              <p class="stop-status">Done</p>
-              <p class="stop-name">OSHA 30-Hour Construction</p>
-              <p class="stop-detail">Earned December 2026</p>
-            </li>
-            <li class="stop stop-now">
-              <span class="stop-marker" aria-hidden="true"></span>
-              <p class="stop-status">In progress</p>
-              <p class="stop-name">MESH Certificate</p>
-              <p class="stop-detail">With NC State IES and the NC Department of Labor</p>
-            </li>
-            <li class="stop stop-now">
-              <span class="stop-marker" aria-hidden="true"></span>
-              <p class="stop-status">In progress</p>
-              <p class="stop-name">Google Data Analytics</p>
-              <p class="stop-detail">For tracking incident rates and safety trends</p>
-            </li>
-            <li class="stop stop-next">
-              <span class="stop-marker" aria-hidden="true"></span>
-              <p class="stop-status">Up next</p>
-              <p class="stop-name">B.S. in Environmental Health and Safety</p>
-              <p class="stop-detail">UMGC, finishing Spring 2027</p>
-            </li>
-            <li class="stop stop-goal">
-              <span class="stop-marker" aria-hidden="true"></span>
-              <p class="stop-status">Goal</p>
-              <p class="stop-name">Certified Safety Professional (CSP)</p>
-              <p class="stop-detail">The finish line, after graduation</p>
-            </li>
-        </ol>
-        <div class="also">
-          <h3>Also certified</h3>
-          <ul>
-            <li>DOT Compliance<span>Hazardous Materials Transportation</span></li>
-            <li>First Aid / CPR / AED<span>American Heart Association Heartsaver, issued June 2025</span></li>
-            <li>MTA: Security Fundamentals<span>Microsoft Technology Associate, earned 2021</span></li>
-            <li>SCCA Flag and Communications<span>Sports Car Club of America</span></li>
-          </ul>
+<style>
+.form { border: 1.5px solid var(--color-ink); }
+.form .fh { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-xs) var(--space-md); padding: var(--space-sm) var(--space-md); border-bottom: 1.5px solid var(--color-ink); background: var(--color-paper-2); }
+.form .fh b { font-family: var(--font-display); font-stretch: 112%; font-weight: 650; font-size: var(--text-lg); }
+.form .fh span { font-size: var(--text-xs); color: var(--color-muted); align-self: center; }
+.form ol { list-style: none; }
+.form li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: var(--space-sm); padding: var(--space-sm) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); align-items: start; }
+.form li:last-child { border-bottom: 0; }
+.cb { width: 18px; height: 18px; border: 1.5px solid var(--color-ink); border-radius: 2px; margin-top: var(--space-2xs); display: grid; place-items: center; }
+.cb svg { width: 12px; height: 12px; }
+.cb.half { background: linear-gradient(135deg, var(--color-accent) 50%, transparent 50%); }
+.form li b { font-weight: 600; }
+.form li p { color: var(--color-muted); font-size: var(--text-sm); }
+.form li.goal b { font-family: var(--font-display); font-stretch: 112%; font-size: 1.25rem; }
+.ini { font-size: var(--text-sm); text-align: right; white-space: nowrap; }
+.ini span { display: inline-block; margin-left: var(--space-xs); padding: 0 var(--space-xs); border-bottom: 1px solid var(--color-ink); font-weight: 600; }
+.tr-wrap { overflow-x: auto; border: 1.5px solid var(--color-ink); margin-top: var(--space-xl); }
+.tr { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+.tr caption { text-align: left; caption-side: top; padding: var(--space-sm) var(--space-md); border-bottom: 1.5px solid var(--color-ink); background: var(--color-paper-2); }
+.tr caption b { font-family: var(--font-display); font-stretch: 112%; font-weight: 650; font-size: var(--text-lg); }
+.tr th { text-align: left; font-weight: 600; font-size: var(--text-xs); color: var(--color-muted); border-bottom: var(--rule-hair) solid var(--color-ink); padding: var(--space-xs) var(--space-sm); }
+.tr td { border-bottom: var(--rule-hair) solid var(--color-rule); padding: var(--space-sm); vertical-align: top; }
+.tr tr:last-child td { border-bottom: 0; }
+.tr td + td, .tr th + th { border-left: var(--rule-hair) solid var(--color-rule); }
+.tr td:first-child { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tr .auth { color: var(--color-muted); }
+@media (max-width: 40rem) { .form li { grid-template-columns: 22px minmax(0, 1fr); } .ini { grid-column: 2; text-align: left; } .ini span { margin-left: 0; } }
+</style>
+<section class="sec" id="certifications" aria-labelledby="cert-h">
+  <div class="container">
+    <div class="sec-head"><h2 id="cert-h">Certifications</h2><p class="sheet-no">Sheet 4 of 7</p></div>
+    <div class="split">
+      <div>
+        <h3 style="font-size:1.5rem">Route to CSP</h3>
+        <p class="intro" style="margin-top:var(--space-sm)">Where I am on the way to becoming a Certified Safety Professional, checked off like a safety walk. Below it is everything I hold today, logged the way I would for any employee.</p>
+      </div>
+      <div>
+        <div class="form">
+          <div class="fh"><b>Credential walk</b><span>Inspector: MO, Rev. Dec 2026</span></div>
+          <ol>
+            <li><span class="cb"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6.5 5 9l5-6"/></svg></span><div><b>OSHA 30-Hour General Industry</b><p>OSHA Outreach, 29 CFR 1910</p></div><p class="ini">Oct 2025<span>MO</span></p></li>
+            <li><span class="cb"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6.5 5 9l5-6"/></svg></span><div><b>OSHA 30-Hour Construction</b><p>OSHA Outreach, 29 CFR 1926</p></div><p class="ini">Dec 2026<span>MO</span></p></li>
+            <li><span class="cb half"></span><div><b>MESH Certificate</b><p>NC State IES and NC Department of Labor</p></div><p class="ini">In progress</p></li>
+            <li><span class="cb half"></span><div><b>Google Data Analytics</b><p>For tracking incident rates and safety trends</p></div><p class="ini">In progress</p></li>
+            <li><span class="cb"></span><div><b>B.S. in Environmental Health and Safety</b><p>UMGC</p></div><p class="ini">Spring 2027</p></li>
+            <li class="goal"><span class="cb"></span><div><b>Certified Safety Professional</b><p>BCSP, the finish line</p></div><p class="ini">After graduation</p></li>
+          </ol>
+        </div>
+        <div class="tr-wrap">
+          <table class="tr">
+            <caption><b>Training record</b></caption>
+            <thead><tr><th scope="col">Rec.</th><th scope="col">Course or credential</th><th scope="col">Issued by</th><th scope="col">Date</th></tr></thead>
+            <tbody>
+              <tr><td>T-01</td><td>OSHA 30-Hour General Industry</td><td class="auth">OSHA Outreach, 29 CFR 1910</td><td>Oct 2025</td></tr>
+              <tr><td>T-02</td><td>OSHA 30-Hour Construction</td><td class="auth">OSHA Outreach, 29 CFR 1926</td><td>Dec 2026</td></tr>
+              <tr><td>T-03</td><td>DOT Compliance</td><td class="auth">Hazardous materials transportation</td><td></td></tr>
+              <tr><td>T-04</td><td>First Aid, CPR and AED</td><td class="auth">American Heart Association Heartsaver</td><td>Jun 2025</td></tr>
+              <tr><td>T-05</td><td>MTA: Security Fundamentals</td><td class="auth">Microsoft Technology Associate</td><td>2021</td></tr>
+              <tr><td>T-06</td><td>Flag and Communications</td><td class="auth">Sports Car Club of America</td><td></td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section id="volunteer" class="reveal">
-      <div class="container">
-        <h2>Volunteer and field experience</h2>
-        <p class="section-lead prose">With the Sports Car Club of America (SCCA) at Virginia International Raceway, I put EHS principles to work in a fast, high-stakes setting.</p>
-        <div class="race-card">
+<style>
+.race { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
+.race-card { position: relative; border: 1.5px solid var(--color-ink); padding: var(--space-xl) var(--space-lg) var(--space-lg); }
+.race-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 12px; border-bottom: 1.5px solid var(--color-ink); background: repeating-conic-gradient(var(--color-ink) 0 25%, var(--color-paper) 0 50%) 0 0 / 12px 12px; }
+.race-card h3 { font-size: 1.5rem; margin-bottom: var(--space-xs); }
+.race-card p { color: var(--color-muted); }
+@media (max-width: 52rem) { .race { grid-template-columns: minmax(0, 1fr); } }
+</style>
+<section class="sec" id="volunteer" aria-labelledby="vol-h">
+  <div class="container">
+    <div class="sec-head"><h2 id="vol-h">At the racetrack</h2><p class="sheet-no">Sheet 5 of 7</p></div>
+    <div class="split">
+      <div><p class="intro">With the Sports Car Club of America (SCCA) at Virginia International Raceway, I put EHS principles to work in a fast, high-stakes setting.</p></div>
+      <div class="race">
+<div class="race-card">
           <h3>Grid operations</h3>
           <p>Pre-race vehicle safety inspections (stickers, harnesses, and fluid leaks), spill and hazmat response, driver direction, black flag enforcement, and staging 20 to 50 cars with a three-person team.</p>
         </div>
-        <div class="race-card">
+<div class="race-card">
           <h3>Timing and scoring</h3>
           <p>Manual lap tracking, grid sheet printing, and transponder troubleshooting in the race tower during live events, where accuracy under time pressure matters. Earned the SCCA Flag and Communications (F&amp;C) certification.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section id="skills" class="reveal">
-      <div class="container">
-        <h2>Skills</h2>
-        <div class="skill-groups">
+<style>
+.skill-groups { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); }
+.skill-group h3 { font-size: 1.25rem; padding-bottom: var(--space-xs); border-bottom: 1.5px solid var(--color-ink); margin-bottom: var(--space-xs); }
+.skill-group ul { list-style: none; }
+.skill-group li { padding: var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
+@media (max-width: 64rem) { .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .skill-groups { grid-template-columns: minmax(0, 1fr); } }
+</style>
+<section class="sec" id="skills" aria-labelledby="skills-h">
+  <div class="container">
+    <div class="sec-head"><h2 id="skills-h">Skills</h2><p class="sheet-no">Sheet 6 of 7</p></div>
+    <div class="skill-groups">
           <div class="skill-group">
             <h3>Safety and compliance</h3>
             <ul><li>OSHA standards</li><li>DOT coordination</li><li>Regulatory compliance</li><li>Safety inspections and audits</li><li>Incident investigation</li><li>Emergency response</li><li>Hazmat response</li><li>Fire and life safety (NFPA 30)</li></ul>
@@ -833,144 +738,984 @@
             <h3>Tools and communication</h3>
             <ul><li>Technical writing</li><li>Training design (ADDIE)</li><li>Data analysis</li><li>AutoCAD</li><li>Team coordination</li></ul>
           </div>
-        </div>
+  </div>
+</section>
+
+<style>
+.contact { padding-block: var(--section-gap); scroll-margin-top: calc(var(--space-md) - var(--section-gap)); }
+.contact .sheet { padding-top: var(--space-2xl); }
+.contact h2 { font-size: var(--text-section); color: var(--color-bp-line); }
+.contact .copy { margin-top: var(--space-md); max-width: 52ch; font-size: var(--text-lg); line-height: 1.45; }
+.contact .title-block { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr) auto; margin-top: var(--space-2xl); }
+@media (max-width: 52rem) { .contact .title-block { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .contact .title-block > * { border-top: var(--rule-hair) solid var(--color-bp-rule); } }
+</style>
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="container">
+    <div class="sheet on-bp">
+      <h2 id="contact-h">Let’s talk</h2>
+      <p class="copy">I’m open to EHS, compliance, and environmental health roles in manufacturing, pharmaceutical, and industrial settings, in the Raleigh-Durham area and beyond. I’d love to hear from you.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:ncsumbo@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/mollybowens" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-ghost" href="Molly-Owens-Resume.pdf" download>Download my resume (PDF)</a>
       </div>
-    </section>
-
-    <section id="contact" class="reveal">
-      <div class="container">
-        <h2>Contact</h2>
-        <p class="prose" style="color: var(--muted);">I'm open to EHS, compliance, and environmental health roles in manufacturing, pharmaceutical, and industrial settings, in the Raleigh-Durham area and beyond. I'd love to hear from you.</p>
-        <div class="contact-row">
-          <a class="btn btn-primary" href="mailto:ncsumbo@gmail.com">Email me</a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/mollybowens" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="btn btn-secondary" href="Molly-Owens-Resume.pdf" download>Download my resume (PDF)</a>
-        </div>
+      <div class="title-block">
+        <div><p class="k">Email</p><p class="v"><a href="mailto:ncsumbo@gmail.com">ncsumbo@gmail.com</a></p></div>
+        <div><p class="k">Based in</p><p class="v">Clayton, NC</p></div>
+        <div><p class="k">Sheet</p><p class="v">7 of 7</p></div>
+        <div class="rev"><p class="k">Rev.</p><p class="v">Dec 2026</p></div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-  </main>
+</main>
 
-  <footer>
-    <p>This portfolio grows with new coursework, certifications, and experience. Last updated December 2026.</p>
-  </footer>
+<style>
+footer { padding-block: 0 var(--space-xl); font-size: var(--text-xs); color: var(--color-muted); }
+.to-top { position: fixed; right: var(--space-lg); bottom: var(--space-lg); z-index: 200; width: 44px; height: 44px; display: grid; place-items: center; border-radius: var(--radius); background: var(--color-accent); color: var(--color-accent-ink); border: 1.5px solid var(--color-accent-ink); cursor: pointer; transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.js .to-top:not(.show) { opacity: 0; pointer-events: none; transform: translateY(8px); }
+.to-top svg { width: 20px; height: 20px; }
+@media print {
+  .nav, .to-top, .xh, .filters, .case-toggle { display: none !important; }
+  .case-body[hidden] { display: block !important; }
+  .sheet { background: none !important; color: var(--color-ink) !important; border-color: var(--color-ink) !important; }
+  .sheet *, .title-block { color: var(--color-ink) !important; background: none !important; }
+  .sec, .contact { padding-block: var(--space-xl) 0; break-inside: avoid-page; }
+}
+</style>
+<footer>
+  <div class="container"><p>This portfolio grows with new coursework, certifications and experience. Last updated December 2026.</p></div>
+</footer>
 
-  <button type="button" class="to-top" aria-label="Back to top">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-  </button>
+<button type="button" class="to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
 
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+<script>
+/* hairline kernel sha256:346b48bdef2cdfafd5343eba01494255cf75f9c078e6fcd1aafc62bab62980a1 */
+/*
+ * HL: everything a figure may call. Read this index; the code under it is the
+ * package's src/core, unchanged, and a figure should not need to read it.
+ *
+ * Every figure is drawn in a 400 × 320 viewBox. World space is x/y on the
+ * ground and z up. Plates are filled with the ground colour and painted back
+ * to front, so a nearer one covers a farther one: append in that order. At
+ * the default camera, Cam(45, 0.5, S), +x runs down to the right and +y down
+ * to the left, so the corner with the largest x and y is nearest the viewer:
+ * append by ascending x + y, from the far corner (smallest x and y) to it.
+ *
+ * Camera
+ *   Cam(azDeg, k, S)                       a camera: azimuth in degrees, k = sin(elevation) (0.5 is the 2:1 view), S = scale
+ *   fit(C, points, cx, cy)                 centres the box of [x, y, z] points on (cx, cy); call it once, before proj
+ *                                          it only centres, it never scales: choose S by trying values, with the most extreme pose in points.
+ *                                          The six figures use S 1.42 to 2.12; the boxes they fit come out 230 to 310 wide and 180 to 245 tall
+ *   proj(C)                                returns P(x, y, z), which gives [sx, sy]
+ *   unproj(C, sx, sy, z)                   the world [x, y] under a screen point, on the plane at height z
+ *   facing(C)                              returns front(sample): whether a ring sample faces the camera
+ * Rounded solids
+ *   rrect(u0, v0, u1, v1, r, n)            a rounded rectangle, as a ring of samples {u, v, nu, nv}
+ *   circ(R, n)                             a circle, as a ring
+ *   rings(x0, y0, x1, y1, r, b)            [ring, inner]: a rounded footprint and its crease ring, inset by b
+ *                                          r, the corner radius, is cut to half the shorter side. b, the crease's inset in world units
+ *                                          (0.6 to 2.2 in the figures), must stay under half the shorter side or the crease turns inside out
+ *   prism(P, front, ring, inner, z0, z1)   {sil, crease}: a solid standing from z0 to z1, as two path strings
+ *   ringAt(P, ring, z)                     the ring's points, projected at height z
+ *   run(ring, keep)                        the one cyclic run of samples that pass keep
+ *   hull(points)                           the convex hull of screen points
+ *   extremes(P, ring)                      [left, right, nearest] samples: where dashed drops fall from
+ *   fillet(points, radii, n)               rounds every vertex of a closed polygon; returns the new points
+ *                                          radii is an array, one radius per vertex, each cut to half its shorter edge; a single number gives NaN.
+ *                                          n is the steps round each corner, default 4: each vertex becomes n + 1 points
+ *   ghost(P, front, ring, z0, depth)       a reflection's path {d, y0, y1}; reflect() draws it for you
+ * Paths and numbers
+ *   poly(points)                           a closed path string
+ *   open(points)                           an open polyline string
+ *   seg(a, b)                              one segment between two screen points [sx, sy], as its own subpath; project world points with P first
+ *   clamp(v, a, b)
+ *   lerp(a, b, t)
+ *   rad(deg)
+ *   r2(n)                                  two decimals
+ * The continuous clock: one spring per moving number
+ *   spring(x, opts)                        at rest on x; write .t to retarget; opts {k, c, m, eps}, default k 100, c 18, m 1
+ *   stepS(sp, dt)                          advances by dt seconds; returns whether it is still moving
+ * The discrete clock: a 700ms tween on (.32, .72, 0, 1)
+ *   tween(v, dur)                          at rest on v; dur defaults to 700 (ms)
+ *   tset(tw, to, now, delay)               retargets from where it is, after delay ms: the stagger
+ *                                          the same target again does nothing, so calling it on every pointer move is safe
+ *   tval(tw, now)                          its value at now
+ *   tdone(tw, now)                         whether it has landed
+ *   bezier(x1, y1, x2, y2)                 a CSS cubic-bezier, as a function of progress
+ *   EASE_LIFT                              the lift curve itself
+ *   reducedMotion()                        true when the reader asked for less motion; springs and tweens already land at once
+ *   setReducedMotion(on)                   the loop's business, not a figure's
+ * Drawing
+ *   mk(tag, attrs, parent)                 one svg element: the only way a figure makes a node
+ *   solid(parent)                          {g, sil, cr}: a group holding a silhouette path and a crease path
+ *   put(solid, paths)                      writes prism()'s {sil, crease} into solid()'s {sil, cr}: sil into sil, crease into cr
+ *   flatDot(parent, C, r, cls)             a dot lying on the ground plane; cls is "dot", "dot m" or "dot off"
+ *   place(el, point)                       moves a dot or a circle to [sx, sy]
+ *   reflect(svg, parent, P, front, ring, z0, depth)   a fading mirror under a solid
+ *   fade(svg, y0, y1, a0)                  a vertical fade, as a mask; returns the value for a mask attribute
+ * Life
+ *   register(stage, tick)                  joins the one frame loop; tick(dt in seconds, now in ms) returns true to ask for another frame; gives {wake, unregister}
+ *   pointer(stage, handlers)               {move(point), down(point), leave()}, points in viewBox units; returns its disposer
+ *   disposer()                             {add, on, dispose}: collects tear-down, so destroy is bag.dispose
+ * The bench's business, not a figure's
+ *   css(lightDark)
+ *   inject(root)
+ *   tour(stage, stops, onStop)             an unseen pointer that walks the stops, [x, y] in viewBox units or null to leave, and gives way to a real one; onStop(i) on each arrival; returns {stop}
+ *   LAP                                    the default stops: a diamond around the centre, then a leave
+ *
+ * Classes, on path, polygon, ellipse and line. They are the whole palette; a
+ * figure sets no colour, width or fill of its own.
+ *     (none)   filled with the ground colour, medium stroke
+ *     sil      the silhouette's stroke        hi    the bright stroke: the only highlight
+ *     lo       the dim stroke                 nf    no fill        fo   fill only, no stroke
+ *     dash     a dashed guide
+ *     dot      a bright dot                   dot m   a medium dot     dot off   a dim dot
+ */
+var HL = (() => {
+  var __defProp = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames = Object.getOwnPropertyNames;
+  var __hasOwnProp = Object.prototype.hasOwnProperty;
+  var __export = (target, all) => {
+    for (var name in all)
+      __defProp(target, name, { get: all[name], enumerable: true });
+  };
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function") {
+      for (let key of __getOwnPropNames(from))
+        if (!__hasOwnProp.call(to, key) && key !== except)
+          __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
+    }
+    return to;
+  };
+  var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-      // Dark mode switch
-      var toggle = document.querySelector('.theme-toggle');
-      function labelToggle() {
-        var dark = root.getAttribute('data-theme') === 'dark';
-        toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  // packages/hairline/src/core/kernel.ts
+  var kernel_exports = {};
+  __export(kernel_exports, {
+    Cam: () => Cam,
+    EASE_LIFT: () => EASE_LIFT,
+    LAP: () => LAP,
+    bezier: () => bezier,
+    circ: () => circ,
+    clamp: () => clamp,
+    css: () => css,
+    disposer: () => disposer,
+    extremes: () => extremes,
+    facing: () => facing,
+    fade: () => fade,
+    fillet: () => fillet,
+    fit: () => fit,
+    flatDot: () => flatDot,
+    ghost: () => ghost,
+    hull: () => hull,
+    inject: () => inject,
+    lerp: () => lerp,
+    mk: () => mk,
+    open: () => open,
+    place: () => place,
+    pointer: () => pointer,
+    poly: () => poly,
+    prism: () => prism,
+    proj: () => proj,
+    put: () => put,
+    r2: () => r2,
+    rad: () => rad,
+    reducedMotion: () => reducedMotion,
+    reflect: () => reflect,
+    register: () => register,
+    ringAt: () => ringAt,
+    rings: () => rings,
+    rrect: () => rrect,
+    run: () => run,
+    seg: () => seg,
+    setReducedMotion: () => setReducedMotion,
+    solid: () => solid,
+    spring: () => spring,
+    stepS: () => stepS,
+    tdone: () => tdone,
+    tour: () => tour,
+    tset: () => tset,
+    tval: () => tval,
+    tween: () => tween,
+    unproj: () => unproj
+  });
+
+  // packages/hairline/src/core/iso.ts
+  var clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  var lerp = (a, b, t) => a + (b - a) * t;
+  var rad = (d) => d * Math.PI / 180;
+  var r2 = (n) => Math.round(n * 100) / 100;
+  var poly = (pts) => "M" + pts.map((p) => r2(p[0]) + " " + r2(p[1])).join("L") + "Z";
+  var seg = (a, b) => `M${r2(a[0])} ${r2(a[1])}L${r2(b[0])} ${r2(b[1])}`;
+  var open = (pts) => pts.length < 2 ? "" : "M" + pts.map((p) => r2(p[0]) + " " + r2(p[1])).join("L");
+  var Cam = (azDeg, k, S) => ({ az: rad(azDeg), k, S, ox: 0, oy: 0 });
+  function proj(C) {
+    const c = Math.cos(C.az), s = Math.sin(C.az), zf = Math.sqrt(1 - C.k * C.k);
+    return (x, y, z) => {
+      const X = x * c - y * s, Y = x * s + y * c;
+      return [C.ox + C.S * X, C.oy + C.S * (Y * C.k - z * zf)];
+    };
+  }
+  function unproj(C, sx, sy, z) {
+    const c = Math.cos(C.az), s = Math.sin(C.az), zf = Math.sqrt(1 - C.k * C.k);
+    const X = (sx - C.ox) / C.S, Y = ((sy - C.oy) / C.S + z * zf) / C.k;
+    return [X * c + Y * s, -X * s + Y * c];
+  }
+  function fit(C, pts, cx, cy) {
+    C.ox = 0;
+    C.oy = 0;
+    const P = proj(C);
+    let a = 1e9, b = -1e9, c = 1e9, d = -1e9;
+    for (const p of pts) {
+      const q = P(p[0], p[1], p[2]);
+      a = Math.min(a, q[0]);
+      b = Math.max(b, q[0]);
+      c = Math.min(c, q[1]);
+      d = Math.max(d, q[1]);
+    }
+    C.ox = cx - (a + b) / 2;
+    C.oy = cy - (c + d) / 2;
+  }
+  function rrect(u0, v0, u1, v1, r, n = 4) {
+    r = Math.max(0, Math.min(r, (u1 - u0) / 2, (v1 - v0) / 2));
+    const out = [];
+    for (const [cu, cv, a0] of [[u1 - r, v1 - r, 0], [u0 + r, v1 - r, 90], [u0 + r, v0 + r, 180], [u1 - r, v0 + r, 270]])
+      for (let k = 0; k <= n; k++) {
+        const a = rad(a0 + 90 * k / n), ca = Math.cos(a), sa = Math.sin(a);
+        out.push({ u: cu + r * ca, v: cv + r * sa, nu: ca, nv: sa });
       }
-      labelToggle();
-      toggle.addEventListener('click', function () {
-        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        try { localStorage.setItem('theme', next); } catch (e) {}
-        labelToggle();
-      });
+    return out;
+  }
+  function circ(R, n = 96) {
+    const out = [];
+    for (let k = 0; k < n; k++) {
+      const a = k / n * Math.PI * 2, ca = Math.cos(a), sa = Math.sin(a);
+      out.push({ u: R * ca, v: R * sa, nu: ca, nv: sa });
+    }
+    return out;
+  }
+  function hull(input) {
+    const pts = input.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    const x = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+    const lo = [], up = [];
+    for (const p of pts) {
+      while (lo.length > 1 && x(lo[lo.length - 2], lo[lo.length - 1], p) <= 0) lo.pop();
+      lo.push(p);
+    }
+    for (let i = pts.length - 1; i >= 0; i--) {
+      const p = pts[i];
+      while (up.length > 1 && x(up[up.length - 2], up[up.length - 1], p) <= 0) up.pop();
+      up.push(p);
+    }
+    lo.pop();
+    up.pop();
+    return lo.concat(up);
+  }
+  var ringAt = (P, ring, z) => ring.map((q) => P(q.u, q.v, z));
+  var facing = (C) => {
+    const s = Math.sin(C.az), c = Math.cos(C.az);
+    return (q) => q.nu * s + q.nv * c >= -1e-6;
+  };
+  function run(ring, keep) {
+    const n = ring.length;
+    let s = -1;
+    for (let i = 0; i < n; i++) if (keep(ring[i]) && !keep(ring[(i + n - 1) % n])) {
+      s = i;
+      break;
+    }
+    if (s < 0) return keep(ring[0]) ? ring.slice() : [];
+    const out = [];
+    for (let k = 0; k < n && keep(ring[(s + k) % n]); k++) out.push(ring[(s + k) % n]);
+    return out;
+  }
+  function prism(P, front, ring, inner, z0, z1) {
+    return {
+      sil: poly(hull(ringAt(P, ring, z1).concat(ringAt(P, ring, z0)))),
+      crease: inner ? open(ringAt(P, run(inner, front), z1)) : ""
+    };
+  }
+  var rings = (x0, y0, x1, y1, r, b) => [
+    rrect(x0, y0, x1, y1, r),
+    rrect(x0 + b, y0 + b, x1 - b, y1 - b, Math.max(0.3, r - b))
+  ];
+  function extremes(P, ring) {
+    const pr = ring.map((q) => P(q.u, q.v, 0));
+    let a = 0, b = 0, c = 0;
+    pr.forEach((p, k) => {
+      if (p[0] < pr[a][0]) a = k;
+      if (p[0] > pr[b][0]) b = k;
+      if (p[1] > pr[c][1]) c = k;
+    });
+    return [ring[a], ring[b], ring[c]];
+  }
+  function fillet(pts, rs, n = 4) {
+    const m = pts.length, out = [];
+    for (let i = 0; i < m; i++) {
+      const a = pts[(i + m - 1) % m], p = pts[i], b = pts[(i + 1) % m];
+      const la = Math.hypot(a[0] - p[0], a[1] - p[1]), lb = Math.hypot(b[0] - p[0], b[1] - p[1]);
+      const t = Math.min(rs[i], la / 2, lb / 2);
+      const p1 = [p[0] + (a[0] - p[0]) / la * t, p[1] + (a[1] - p[1]) / la * t];
+      const p2 = [p[0] + (b[0] - p[0]) / lb * t, p[1] + (b[1] - p[1]) / lb * t];
+      for (let k = 0; k <= n; k++) {
+        const s = k / n, w = 1 - s;
+        out.push([w * w * p1[0] + 2 * w * s * p[0] + s * s * p2[0], w * w * p1[1] + 2 * w * s * p[1] + s * s * p2[1]]);
+      }
+    }
+    return out;
+  }
+  function ghost(P, front, ring, z0, depth) {
+    const f = run(ring, front), lowP = ringAt(P, f, z0 - depth);
+    return {
+      d: open(lowP) + [f[0], f[f.length - 1]].map((q) => seg(P(q.u, q.v, z0), P(q.u, q.v, z0 - depth))).join(""),
+      y0: Math.min(...ringAt(P, f, z0).map((p) => p[1])),
+      y1: Math.max(...lowP.map((p) => p[1])) + 2
+    };
+  }
 
-      // Stats count up once on load
-      var nums = document.querySelectorAll('[data-count]');
-      if (!reduce) {
-        nums.forEach(function (el) {
-          var end = parseInt(el.getAttribute('data-count'), 10);
-          var start = null;
-          el.textContent = '0';
-          function step(t) {
-            if (!start) start = t;
-            var p = Math.min((t - start) / 900, 1);
-            el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
-            if (p < 1) requestAnimationFrame(step);
+  // packages/hairline/src/core/motion.ts
+  var reduced = false;
+  var setReducedMotion = (on) => {
+    reduced = on;
+  };
+  var reducedMotion = () => reduced;
+  function spring(x, o = {}) {
+    return { x, v: 0, t: x, k: o.k ?? 100, c: o.c ?? 18, m: o.m ?? 1, eps: o.eps ?? 0.01 };
+  }
+  function stepS(sp, dt) {
+    if (reduced) {
+      sp.x = sp.t;
+      sp.v = 0;
+      return false;
+    }
+    const n = Math.max(1, Math.ceil(dt * 240)), h = dt / n;
+    for (let i = 0; i < n; i++) {
+      const a = (-sp.k * (sp.x - sp.t) - sp.c * sp.v) / sp.m;
+      sp.v += a * h;
+      sp.x += sp.v * h;
+    }
+    if (Math.abs(sp.x - sp.t) < sp.eps && Math.abs(sp.v) < sp.eps * 10) {
+      sp.x = sp.t;
+      sp.v = 0;
+      return false;
+    }
+    return true;
+  }
+  function bezier(x1, y1, x2, y2) {
+    const cx = 3 * x1, bx = 3 * (x2 - x1) - cx, ax = 1 - cx - bx;
+    const cy = 3 * y1, by = 3 * (y2 - y1) - cy, ay = 1 - cy - by;
+    const X = (u) => ((ax * u + bx) * u + cx) * u;
+    const Y = (u) => ((ay * u + by) * u + cy) * u;
+    const dX = (u) => (3 * ax * u + 2 * bx) * u + cx;
+    return (t) => {
+      if (t <= 0) return 0;
+      if (t >= 1) return 1;
+      let u = t;
+      for (let i = 0; i < 8; i++) {
+        const e = X(u) - t;
+        if (Math.abs(e) < 1e-5) break;
+        const d = dX(u);
+        if (Math.abs(d) < 1e-6) break;
+        u -= e / d;
+      }
+      if (!(u >= 0 && u <= 1) || Math.abs(X(u) - t) > 1e-4) {
+        let lo = 0, hi = 1;
+        u = t;
+        for (let i = 0; i < 24; i++) {
+          if (X(u) < t) lo = u;
+          else hi = u;
+          u = (lo + hi) / 2;
+        }
+      }
+      return Y(u);
+    };
+  }
+  var EASE_LIFT = bezier(0.32, 0.72, 0, 1);
+  var tween = (v, dur = 700) => ({ from: v, to: v, t0: -1e9, dur });
+  var tval = (tw, now) => {
+    const p = clamp((now - tw.t0) / tw.dur, 0, 1);
+    return tw.from + (tw.to - tw.from) * (reduced ? 1 : EASE_LIFT(p));
+  };
+  var tset = (tw, to, now, delay) => {
+    if (tw.to === to) return;
+    tw.from = tval(tw, now);
+    tw.to = to;
+    tw.t0 = now + delay;
+  };
+  var tdone = (tw, now) => reduced || now >= tw.t0 + tw.dur;
+
+  // packages/hairline/src/core/stage.ts
+  var NS = "http://www.w3.org/2000/svg";
+  function mk(tag, attrs, parent) {
+    const e = document.createElementNS(NS, tag);
+    if (attrs) for (const k in attrs) e.setAttribute(k, String(attrs[k]));
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function solid(parent) {
+    const g = mk("g", {}, parent);
+    return { g, sil: mk("path", { class: "sil" }, g), cr: mk("path", { class: "nf lo" }, g) };
+  }
+  var put = (el, s) => {
+    el.sil.setAttribute("d", s.sil);
+    el.cr.setAttribute("d", s.crease);
+  };
+  var flatDot = (parent, C, r, cls) => mk("ellipse", { rx: r2(r * C.S), ry: r2(r * C.S * C.k), class: cls }, parent);
+  var place = (el, q) => {
+    el.setAttribute("cx", String(r2(q[0])));
+    el.setAttribute("cy", String(r2(q[1])));
+  };
+  var fid = 0;
+  function fade(svg, y0, y1, a0 = 0.7) {
+    const id = "hl-fd" + ++fid, defs = mk("defs", {}, svg);
+    const lg = mk("linearGradient", { id: id + "g", gradientUnits: "userSpaceOnUse", x1: 0, y1: r2(y0), x2: 0, y2: r2(y1) }, defs);
+    mk("stop", { offset: 0, "stop-color": "#fff", "stop-opacity": a0 }, lg);
+    mk("stop", { offset: 1, "stop-color": "#fff", "stop-opacity": 0 }, lg);
+    const m = mk("mask", { id, maskUnits: "userSpaceOnUse", x: 0, y: 0, width: 400, height: 320 }, defs);
+    mk("rect", { x: 0, y: 0, width: 400, height: 320, fill: `url(#${id}g)` }, m);
+    return `url(#${id})`;
+  }
+  function reflect(svg, parent, P, front, ring, z0, depth) {
+    const r = ghost(P, front, ring, z0, depth);
+    const gh = mk("g", { class: "ghost", mask: fade(svg, r.y0, r.y1) }, parent);
+    mk("path", { d: r.d }, gh);
+  }
+  var boards = [];
+  var byStage = /* @__PURE__ */ new Map();
+  var raf = 0;
+  var last = 0;
+  var io = null;
+  var rm = null;
+  function frame() {
+    const now = performance.now();
+    const dt = Math.min(0.05, Math.max(0, (now - last) / 1e3));
+    last = now;
+    let any = false;
+    for (const b of boards.slice()) if (b.vis && b.awake) {
+      try {
+        b.awake = !!b.tick(dt, now);
+      } catch (err) {
+        b.awake = false;
+        setTimeout(() => {
+          throw err;
+        });
+      }
+      any = any || b.awake;
+    }
+    raf = any ? requestAnimationFrame(frame) : 0;
+  }
+  function wake(b) {
+    b.awake = true;
+    if (!raf) {
+      last = performance.now();
+      raf = requestAnimationFrame(frame);
+    }
+  }
+  var onMotion = () => {
+    setReducedMotion(!!rm?.matches);
+    boards.forEach(wake);
+  };
+  function start() {
+    if (io) return;
+    io = new IntersectionObserver((es) => {
+      for (const e of es) {
+        const set = byStage.get(e.target);
+        if (!set) continue;
+        for (const b of set) {
+          b.vis = e.isIntersecting;
+          if (b.vis) wake(b);
+        }
+      }
+    }, { rootMargin: "80px" });
+    rm = matchMedia("(prefers-reduced-motion: reduce)");
+    setReducedMotion(rm.matches);
+    rm.addEventListener("change", onMotion);
+  }
+  function stop() {
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0;
+    io?.disconnect();
+    io = null;
+    rm?.removeEventListener("change", onMotion);
+    rm = null;
+  }
+  function register(stage, tick) {
+    start();
+    const b = { stage, tick, vis: false, awake: true };
+    boards.push(b);
+    const peers = byStage.get(stage);
+    if (peers) {
+      for (const p of peers) b.vis = p.vis;
+      peers.add(b);
+      if (b.vis) wake(b);
+    } else {
+      byStage.set(stage, /* @__PURE__ */ new Set([b]));
+      io.observe(stage);
+    }
+    tick(0, performance.now());
+    let gone = false;
+    return {
+      wake: () => {
+        if (!gone) wake(b);
+      },
+      unregister: () => {
+        if (gone) return;
+        gone = true;
+        boards = boards.filter((x) => x !== b);
+        const set = byStage.get(stage);
+        if (set) {
+          set.delete(b);
+          if (!set.size) {
+            byStage.delete(stage);
+            io?.unobserve(stage);
           }
-          requestAnimationFrame(step);
-        });
+        }
+        if (!boards.length) stop();
       }
-
-      // Gentle section reveal
-      var reveals = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window && !reduce) {
-        var ro = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) { e.target.classList.add('is-visible'); ro.unobserve(e.target); }
-          });
-        }, { rootMargin: '0px 0px -8% 0px' });
-        reveals.forEach(function (s) { ro.observe(s); });
-      } else {
-        reveals.forEach(function (s) { s.classList.add('is-visible'); });
+    };
+  }
+  var handlers = /* @__PURE__ */ new WeakMap();
+  var touring = /* @__PURE__ */ new WeakMap();
+  function pointer(stage, on) {
+    handlers.set(stage, on);
+    let tm = 0;
+    const pt = (e) => {
+      const r = stage.getBoundingClientRect();
+      return [(e.clientX - r.left) / r.width * 400, (e.clientY - r.top) / r.height * 320];
+    };
+    const move = (e) => {
+      clearTimeout(tm);
+      touring.get(stage)?.hold();
+      on.move(pt(e), e);
+    };
+    const down = (e) => {
+      clearTimeout(tm);
+      touring.get(stage)?.hold();
+      if (e.pointerType !== "mouse") stage.releasePointerCapture?.(e.pointerId);
+      if (on.down) on.down(pt(e), e);
+      else on.move(pt(e), e);
+    };
+    const leave = (e) => {
+      clearTimeout(tm);
+      tm = window.setTimeout(() => {
+        on.leave(e);
+        touring.get(stage)?.release();
+      }, e.pointerType === "mouse" ? 0 : 1400);
+    };
+    stage.addEventListener("pointermove", move);
+    stage.addEventListener("pointerdown", down);
+    stage.addEventListener("pointerleave", leave);
+    return () => {
+      clearTimeout(tm);
+      if (handlers.get(stage) === on) handlers.delete(stage);
+      stage.removeEventListener("pointermove", move);
+      stage.removeEventListener("pointerdown", down);
+      stage.removeEventListener("pointerleave", leave);
+    };
+  }
+  var LAP = [[128, 150], [200, 118], [272, 150], [200, 206], null];
+  var TRAVEL = 900;
+  var DWELL = 1200;
+  var REST = 1800;
+  var RESUME = 1200;
+  var STAGGER = 450;
+  var GHOST = { pointerType: "ghost" };
+  var started = 0;
+  function entry([x, y]) {
+    const dx = x - 200, dy = y - 160;
+    if (!dx && !dy) return [200, 320];
+    const k = Math.min(dx ? (dx > 0 ? 200 : -200) / dx : Infinity, dy ? (dy > 0 ? 160 : -160) / dy : Infinity);
+    return [200 + dx * k, 160 + dy * k];
+  }
+  function tour(stage, stops, onStop) {
+    let i = 0;
+    let wait = RESUME + STAGGER * (started++ % 4);
+    let t = -1;
+    let at = null;
+    let origin = [200, 320];
+    let hand = false, keys = stage.contains(stage.ownerDocument.activeElement);
+    let gone = false;
+    const leave = () => {
+      at = null;
+      t = -1;
+      handlers.get(stage)?.leave(GHOST);
+    };
+    const tick = (dt) => {
+      if (hand || keys || !stops.length) return false;
+      if (reducedMotion()) {
+        if (at) leave();
+        return false;
       }
-
-      // Highlight the section you're in
-      var links = document.querySelectorAll('.nav-links a');
-      var map = {};
-      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
-      if ('IntersectionObserver' in window) {
-        var no = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting && map[e.target.id]) {
-              links.forEach(function (a) { a.removeAttribute('aria-current'); });
-              map[e.target.id].setAttribute('aria-current', 'true');
-            }
-          });
-        }, { rootMargin: '-45% 0px -50% 0px' });
-        Object.keys(map).forEach(function (id) {
-          var s = document.getElementById(id);
-          if (s) no.observe(s);
-        });
+      if (wait > 0) {
+        wait -= dt * 1e3;
+        return true;
       }
+      const stop2 = stops[i];
+      if (stop2 === null) {
+        if (at) leave();
+        onStop?.(i);
+        i = (i + 1) % stops.length;
+        wait = REST;
+        return true;
+      }
+      const h = handlers.get(stage);
+      if (!h) return true;
+      if (t < 0) {
+        origin = at ?? entry(stop2);
+        t = 0;
+      }
+      t = Math.min(TRAVEL, t + dt * 1e3);
+      const k = EASE_LIFT(t / TRAVEL);
+      at = [origin[0] + (stop2[0] - origin[0]) * k, origin[1] + (stop2[1] - origin[1]) * k];
+      h.move(at, GHOST);
+      if (t < TRAVEL) return true;
+      onStop?.(i);
+      i = (i + 1) % stops.length;
+      t = -1;
+      wait = DWELL;
+      return true;
+    };
+    const take = () => {
+      at = null;
+      t = -1;
+    };
+    const give = () => {
+      if (hand || keys) return;
+      i = 0;
+      t = -1;
+      wait = RESUME;
+      board.wake();
+    };
+    const me = {
+      hold: () => {
+        hand = true;
+        take();
+      },
+      release: () => {
+        if (!hand) return;
+        hand = false;
+        give();
+      }
+    };
+    const focusIn = () => {
+      keys = true;
+      take();
+    };
+    const focusOut = (e) => {
+      if (keys && !stage.contains(e.relatedTarget)) {
+        keys = false;
+        give();
+      }
+    };
+    stage.addEventListener("focusin", focusIn);
+    stage.addEventListener("focusout", focusOut);
+    touring.set(stage, me);
+    const board = register(stage, tick);
+    return {
+      stop: () => {
+        if (gone) return;
+        gone = true;
+        board.unregister();
+        stage.removeEventListener("focusin", focusIn);
+        stage.removeEventListener("focusout", focusOut);
+        if (touring.get(stage) === me) touring.delete(stage);
+        if (at) leave();
+      }
+    };
+  }
+  function disposer() {
+    let fns = [];
+    return {
+      add: (fn) => {
+        fns.push(fn);
+      },
+      on: (target, type, fn, opts) => {
+        const h = fn;
+        target.addEventListener(type, h, opts);
+        fns.push(() => target.removeEventListener(type, h, opts));
+      },
+      dispose: () => {
+        const run2 = fns;
+        fns = [];
+        for (let i = run2.length - 1; i >= 0; i--) run2[i]();
+      }
+    };
+  }
 
-      // Back to top
-      var top = document.querySelector('.to-top');
-      window.addEventListener('scroll', function () {
-        top.classList.toggle('show', window.scrollY > 700);
-      }, { passive: true });
-      top.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  // packages/hairline/src/core/styles.ts
+  var LIGHT = { plate: "#ffffff", hi: "#232327", edge: "#a4a4ac", mid: "#c3c3c9", lo: "#e0e0e4" };
+  var DARK = { plate: "#08090a", hi: "#d0d6e0", edge: "#5b5d64", mid: "#3e3e44", lo: "#29292d" };
+  var KEYS = ["plate", "hi", "edge", "mid", "lo"];
+  var vars = (p) => KEYS.map((k) => `--hl-${k}:var(--hairline-${k},${p[k]});`).join("");
+  var EASE = "cubic-bezier(0.5,0,0.1,1)";
+  var SVG = ":where([data-hairline]>svg)";
+  function css(lightDark) {
+    const both = Object.fromEntries(KEYS.map((k) => [k, `light-dark(${LIGHT[k]},${DARK[k]})`]));
+    return [
+      // the box, and the palette: light unless something below says otherwise
+      `:where([data-hairline]){display:block;position:relative;aspect-ratio:5/4;touch-action:pan-y;user-select:none;-webkit-user-select:none;--hl-sw:var(--hairline-stroke,0.9);${vars(LIGHT)}}`,
+      // the page's color-scheme
+      lightDark ? `:where([data-hairline]){${vars(both)}}` : "",
+      // an ancestor that says dark
+      `:where(.dark,[data-theme="dark"]) :where([data-hairline]){${vars(DARK)}}`,
+      // the figure's own theme option
+      `:where([data-hairline][data-hairline-theme="light"]){${vars(LIGHT)}}`,
+      `:where([data-hairline][data-hairline-theme="dark"]){${vars(DARK)}}`,
+      `:where([data-hairline]:focus-visible){outline:1.5px solid var(--hl-hi);outline-offset:2px}`,
+      `${SVG}{position:absolute;inset:0;width:100%;height:100%;display:block}`,
+      // Riffle's live region: read, not seen
+      `:where([data-hairline]>[data-hairline-live]){position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}`,
+      // the drawing: plates are filled with the plate colour and painted back to front
+      `${SVG} :where(path,polygon,ellipse,line){fill:var(--hl-plate);stroke:var(--hl-mid);stroke-width:var(--hl-sw);vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round;transition:stroke 260ms ${EASE}}`,
+      `${SVG} :where(.nf){fill:none}`,
+      `${SVG} :where(.fo){stroke:none}`,
+      `${SVG} :where(.sil){stroke:var(--hl-edge)}`,
+      `${SVG} :where(.hi){stroke:var(--hl-hi)}`,
+      `${SVG} :where(.lo){stroke:var(--hl-lo)}`,
+      `${SVG} :where(.dash){stroke-dasharray:1 3}`,
+      `${SVG} :where(.dot){stroke:none;fill:var(--hl-hi);transition:fill 260ms ${EASE}}`,
+      `${SVG} :where(.dot.m){fill:var(--hl-edge)}`,
+      `${SVG} :where(.dot.off){fill:var(--hl-lo)}`,
+      `${SVG} :where(.ghost path){fill:none;stroke:var(--hl-mid)}`
+    ].join("");
+  }
+  var done = /* @__PURE__ */ new WeakSet();
+  function inject(root) {
+    if (done.has(root)) return;
+    done.add(root);
+    const doc = root.nodeType === 9 ? root : root.ownerDocument;
+    const win = doc.defaultView;
+    const text = css(!!win?.CSS?.supports?.("color", "light-dark(#000,#fff)"));
+    if (win && "adoptedStyleSheets" in root) {
+      try {
+        const sheet = new win.CSSStyleSheet();
+        sheet.replaceSync(text);
+        root.adoptedStyleSheets = [...root.adoptedStyleSheets, sheet];
+        return;
+      } catch {
+      }
+    }
+    const style = doc.createElement("style");
+    style.setAttribute("data-hairline-style", "");
+    style.textContent = text;
+    (root.nodeType === 9 ? doc.head ?? doc.documentElement : root).appendChild(style);
+  }
+  return __toCommonJS(kernel_exports);
+})();
+/* /hairline kernel */
+
+</script>
+<script>
+{
+  const root = document.documentElement;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Dark mode
+  const toggle = document.getElementById('theme');
+  const label = () => toggle.setAttribute('aria-label', root.getAttribute('data-theme') === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  label();
+  toggle.addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+    label();
+  });
+
+  // Highlight the section you're in
+  const links = document.querySelectorAll('.nav-links a');
+  const map = {};
+  links.forEach(a => { map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    const navObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting && map[e.target.id]) {
+          links.forEach(a => a.removeAttribute('aria-current'));
+          const a = map[e.target.id];
+          a.setAttribute('aria-current', 'true');
+          const ul = a.closest('ul');
+          if (ul.scrollWidth > ul.clientWidth) ul.scrollTo({ left: a.offsetLeft - 16, behavior: reduce ? 'auto' : 'smooth' });
+        }
       });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    Object.keys(map).forEach(id => { const s = document.getElementById(id); if (s) navObs.observe(s); });
+  }
 
-      // Project cards open and close
-      document.querySelectorAll('.case-toggle').forEach(function (btn) {
-        var body = document.getElementById(btn.getAttribute('aria-controls'));
-        btn.addEventListener('click', function () {
-          var open = btn.getAttribute('aria-expanded') === 'true';
-          if (open) {
-            btn.setAttribute('aria-expanded', 'false');
-            btn.textContent = 'Read the full project';
-            if (reduce || !body.animate) { body.hidden = true; return; }
-            var h = body.scrollHeight;
-            body.animate([{ height: h + 'px' }, { height: '0px' }], { duration: 220, easing: 'ease-in' })
-              .onfinish = function () { body.hidden = true; };
-          } else {
-            body.hidden = false;
-            btn.setAttribute('aria-expanded', 'true');
-            btn.textContent = 'Show less';
-            if (reduce || !body.animate) return;
-            var h2 = body.scrollHeight;
-            body.animate([{ height: '0px', opacity: 0 }, { height: h2 + 'px', opacity: 1 }], { duration: 280, easing: 'ease-out' });
-          }
-        });
-      });
+  // Back to top
+  const topBtn = document.querySelector('.to-top');
+  addEventListener('scroll', () => topBtn.classList.toggle('show', scrollY > 700), { passive: true });
+  topBtn.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
 
-      // Topic filters
-      var filterBtns = document.querySelectorAll('.filter-btn');
-      var cases = document.querySelectorAll('.case');
-      filterBtns.forEach(function (fb) {
-        fb.addEventListener('click', function () {
-          var f = fb.getAttribute('data-filter');
-          filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === fb ? 'true' : 'false'); });
-          cases.forEach(function (c) { c.hidden = !(f === 'all' || c.getAttribute('data-topic') === f); });
-        });
-      });
-    })();
-  </script>
+  // Project write-ups open and close
+  const openCase = (btn, open) => {
+    const body = document.getElementById(btn.getAttribute('aria-controls'));
+    if (!open) {
+      btn.setAttribute('aria-expanded', 'false'); btn.textContent = 'Read the full project';
+      if (reduce || !body.animate) { body.hidden = true; return; }
+      const h = body.scrollHeight;
+      body.animate([{ height: h + 'px' }, { height: '0px' }], { duration: 220, easing: 'ease-in' }).onfinish = () => { body.hidden = true; };
+    } else {
+      body.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.textContent = 'Show less';
+      if (reduce || !body.animate) return;
+      const h = body.scrollHeight;
+      body.animate([{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }], { duration: 280, easing: 'ease-out' });
+    }
+  };
+  document.querySelectorAll('.case-toggle').forEach(btn => btn.addEventListener('click', () => openCase(btn, btn.getAttribute('aria-expanded') !== 'true')));
+  // A link straight to a project (#its-name) opens it
+  const openFromHash = () => {
+    const el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.classList.contains('case')) { const b = el.querySelector('.case-toggle'); if (b.getAttribute('aria-expanded') !== 'true') openCase(b, true); }
+  };
+  addEventListener('hashchange', openFromHash); openFromHash();
 
+  // Topic filters
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const cases = document.querySelectorAll('.case');
+  filterBtns.forEach(fb => fb.addEventListener('click', () => {
+    const f = fb.getAttribute('data-filter');
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', b === fb ? 'true' : 'false'));
+    cases.forEach(c => { c.hidden = !(f === 'all' || c.getAttribute('data-topic') === f); });
+  }));
+
+  // CAD crosshair over the hero sheet, mouse only
+  const sheet = document.getElementById('sheet');
+  const xh = sheet.querySelector('.xh');
+  const [ch, cv, cbx, cxy] = ['.h', '.v', '.box', '.xy'].map(q => xh.querySelector(q));
+  if (matchMedia('(pointer: fine)').matches) {
+    sheet.classList.add('cad');
+    sheet.addEventListener('pointermove', e => {
+      const r = sheet.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+      sheet.classList.add('on');
+      ch.style.transform = `translateY(${y}px)`; cv.style.transform = `translateX(${x}px)`; cbx.style.transform = `translate(${x}px,${y}px)`;
+      cxy.style.transform = `translate(${x + 12}px,${y + 10}px)`; cxy.textContent = `x ${Math.round(x)}, y ${Math.round(r.height - y)}`;
+    });
+    sheet.addEventListener('pointerleave', () => sheet.classList.remove('on'));
+  }
+
+  // Hairline: mount the calm post in Detail A
+  window.hairline = figure => {
+    const stage = document.getElementById('hl-stage');
+    HL.inject(document);
+    stage.setAttribute('data-hairline', figure.name);
+    stage.setAttribute('role', 'img');
+    stage.setAttribute('aria-label', figure.means);
+    const svg = HL.mk('svg', { viewBox: '0 0 400 320', 'aria-hidden': 'true' }, stage);
+    const read = { textContent: '' };
+    figure.mount({ stage, svg, read }, figure.range[1]);
+  };
+}
+</script>
+<script>
+(() => {
+/**
+ * Calm post: a flag marshal's post beside the track barrier. The flag hangs
+ * with a soft curl at rest. Bring the pointer near the post and the flag starts
+ * to ripple, more the closer you get; take it away and the cloth settles.
+ * The slider is how far the cloth can swing, in world units.
+ *
+ * The pattern: one continuous input (distance on the ground plane) driving one
+ * spring (the ripple's strength), plus a phase that only advances while the
+ * strength is above zero, so the loop sleeps when the flag is still.
+ */
+const {
+  Cam, clamp, facing, fit, prism, proj, rings, unproj, spring, stepS,
+  mk, poly, seg, pointer, put, register, disposer, solid,
+} = HL;
+
+const POLE = [96, 22], TOP = 84, CLOTH = 46, DROP = 20, SEGS = 14, REACH = 120;
+
+function mount({ stage, svg, read }, value) {
+  const bag = disposer();
+  const C = Cam(45, 0.5, 1.5);
+  fit(C, [[0, 0, -6], [0, 112, -6], [112, 112, -6], [136, 124, 0], [136, -36, 26], [POLE[0], POLE[1] - CLOTH, TOP], [5, 5, 52]], 200, 160);
+  const P = proj(C), front = facing(C);
+  let swing = value;
+
+  const g = mk("g", {}, svg);
+
+  // the platform, then the hut and its roof, back to front
+  const [pr, pi] = rings(0, 0, 112, 112, 8, 2);
+  put(solid(g), prism(P, front, pr, pi, -6, 0));
+  const [hr, hi] = rings(12, 12, 58, 70, 4, 1.2);
+  put(solid(g), prism(P, front, hr, hi, 0, 46));
+  const [rr, ri] = rings(5, 5, 66, 78, 4, 1.6);
+  put(solid(g), prism(P, front, rr, ri, 46, 52));
+
+  // the pole
+  const [lr, li] = rings(POLE[0] - 1.6, POLE[1] - 1.6, POLE[0] + 1.6, POLE[1] + 1.6, 1.5, 0.5);
+  put(solid(g), prism(P, front, lr, li, 0, TOP));
+
+  // the flag: one plate whose outline is rebuilt from the ripple
+  const flag = mk("path", { class: "sil hi" }, g);
+
+  // the barrier along the track, nearest of all, so it goes last
+  const fence = mk("path", { class: "lo nf" }, g);
+  let fd = "";
+  for (let y = -36; y <= 124; y += 32) fd += seg(P(136, y, 0), P(136, y, 26));
+  fd += seg(P(136, -36, 26), P(136, 124, 26)) + seg(P(136, -36, 14), P(136, 124, 14));
+  fence.setAttribute("d", fd);
+
+  const amp = spring(0, { eps: 0.01 });
+  let phase = 0, drawn = "";
+
+  function drawFlag() {
+    const a = amp.x * swing, top = [], bot = [];
+    for (let k = 0; k <= SEGS; k++) {
+      const s = k / SEGS;
+      // rest: a soft, uneven curl; ripple: a travelling wave that grows toward the free edge
+      const curl = 2.2 * Math.sin(s * 2.6) * s;
+      const wave = a * Math.sin(s * 7 - phase) * s;
+      const y = POLE[1] - s * CLOTH, x = POLE[0] + curl + wave, sag = 1.5 * s * s;
+      top.push(P(x, y, TOP - sag));
+      bot.push(P(x, y, TOP - DROP - sag - 0.6 * wave));
+    }
+    const d = poly(top.concat(bot.reverse()));
+    if (d !== drawn) { drawn = d; flag.setAttribute("d", d); }
+  }
+  drawFlag();
+
+  const B = register(stage, (dt) => {
+    const moving = stepS(amp, dt);
+    if (amp.x > 0.005) phase += dt * 6;
+    drawFlag();
+    return moving || amp.t > 0;
+  });
+  bag.add(B.unregister);
+
+  function near(p) {
+    const w = unproj(C, p[0], p[1], 0);
+    const d = Math.hypot(w[0] - POLE[0], w[1] - POLE[1]);
+    amp.t = clamp(1 - d / REACH, 0, 1);
+    read.textContent = amp.t > 0 ? "flag out" : "flag still";
+    B.wake();
+  }
+
+  bag.add(pointer(stage, {
+    move: near,
+    leave: () => { amp.t = 0; read.textContent = "flag still"; B.wake(); },
+  }));
+  bag.add(() => svg.replaceChildren());
+
+  return {
+    set: (v) => { swing = v; B.wake(); },
+    destroy: bag.dispose,
+  };
+}
+
+hairline({
+  name: "calm-post",
+  means: "A flag marshal's post whose flag ripples as the pointer comes near and settles when it leaves.",
+  rules: [1, 3, 5, 7, 8],
+  range: [5, 9, 13],
+  tour: [[300, 120], [240, 200], [120, 150], null],
+  mount,
+});
+
+})();
+</script>
 </body>
 </html>
